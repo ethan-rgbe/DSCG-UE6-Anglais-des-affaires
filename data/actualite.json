@@ -1,5 +1,109 @@
 [
   {
+    "id": "art-0954670e5b",
+    "chapitre_id": "finance",
+    "titre": "Scottish Mortgage manager warns over ‘fraudulent’ claims it is in liquidation",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/nov/30/baillie-gifford-scottish-mortgage-investment-trust-false-claims-baillie-gifford",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-92f4c18d26",
+    "chapitre_id": "finance",
+    "titre": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-bd6cacff0e",
+    "chapitre_id": "finance",
+    "titre": "Vistry shares plunge as housebuilder seeks £500m cash injection",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-3fe0f27de0",
+    "chapitre_id": "finance",
+    "titre": "Rosebank will only earn pocket money for the UK. Burnham must ask himself: is it really worth the backlash? | Polly Toynbee",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/nov/30/rosebank-andy-burnham-backlash",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-0c19818496",
+    "chapitre_id": "finance",
+    "titre": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-d3eb8060d3",
+    "chapitre_id": "finance",
+    "titre": "UK house prices forecast to hit 25-year low relative to incomes",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2026/nov/30/uk-house-prices-forecast-to-hit-25-year-low-relative-to-incomes",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-27876bbcf1",
+    "chapitre_id": "finance",
+    "titre": "US tech stocks rise at end of bruising month",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-ca5997015f",
+    "chapitre_id": "management-rh",
+    "titre": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-ccabe31084",
+    "chapitre_id": "production-marketing",
+    "titre": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-0fb5ac0696",
+    "chapitre_id": "production-marketing",
+    "titre": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-d8aa30646d",
+    "chapitre_id": "production-marketing",
+    "titre": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-41b2b093a2",
+    "chapitre_id": "relations-internationales",
+    "titre": "Chancellor to write to households advising them to fix energy bill tariffs",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-fb18fd8b13",
+    "chapitre_id": "relations-internationales",
+    "titre": "Nvidia launches new measures to better comply with US export controls",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
+    "date": "2026-11-30"
+  },
+  {
     "id": "art-10497bda65",
     "chapitre_id": "finance",
     "titre": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
@@ -56,11 +160,27 @@
     "date": "2026-11-29"
   },
   {
+    "id": "art-bca5568a81",
+    "chapitre_id": "finance",
+    "titre": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+    "date": "2026-11-29"
+  },
+  {
     "id": "art-0dcef41fe7",
     "chapitre_id": "management-rh",
     "titre": "Help Neets into work or education to limit impact of shrinking population, experts say",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/society/2026/nov/29/help-neets-into-work-or-education-to-limit-impact-of-shrinking-population-experts-say",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "art-c5cb967b59",
+    "chapitre_id": "management-rh",
+    "titre": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
     "date": "2026-11-29"
   },
   {
@@ -70,70 +190,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/money/2026/nov/29/something-for-you-how-criminals-are-faking-royal-mails-missed-delivery-card",
     "date": "2026-11-29"
-  },
-  {
-    "id": "art-1b1ad11352",
-    "chapitre_id": "finance",
-    "titre": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "art-2fa7919f99",
-    "chapitre_id": "finance",
-    "titre": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/28/dwp-cyber-incident-probably-attack-former-uk-chief-technology-officer-david-knott",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "art-256cd61e1a",
-    "chapitre_id": "finance",
-    "titre": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "art-8c39e74d33",
-    "chapitre_id": "finance",
-    "titre": "The hill I will die on: Cheques are still the best way to pay for things | Claire Jackson",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/28/the-hill-i-will-die-on-cheques-best-debit-card-chequebook",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "art-19f3c8bdbc",
-    "chapitre_id": "finance",
-    "titre": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/28/grand-theft-anthropic-gta-fightback-against-ai",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "art-7c5229729a",
-    "chapitre_id": "finance",
-    "titre": "‘The key is pricing realistically’: how to sell your home in a falling market",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "art-617dcea84d",
-    "chapitre_id": "finance",
-    "titre": "Being scammed is 'such a challenge to overcome'",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "art-f6fa5fc5ef",
-    "chapitre_id": "finance",
-    "titre": "The Russian billionaire with a secret stake in Tether",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-    "date": "2026-11-28"
   },
   {
     "id": "art-6338b92da0",
@@ -160,6 +216,14 @@
     "date": "2026-11-28"
   },
   {
+    "id": "art-cbc33bf5ff",
+    "chapitre_id": "management-rh",
+    "titre": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+    "date": "2026-11-27"
+  },
+  {
     "id": "art-b69603ed7d",
     "chapitre_id": "production-marketing",
     "titre": "‘Punched in the guts’: Poundland staff left reeling as it goes into administration",
@@ -184,12 +248,20 @@
     "date": "2026-11-27"
   },
   {
-    "id": "art-cbc33bf5ff",
+    "id": "art-14b311d8c9",
     "chapitre_id": "management-rh",
-    "titre": "OpenAI countersues Apple for allegedly stealing trade secrets",
+    "titre": "Employers: do you have concerns about the rollout of Muse and other AI agents?",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-    "date": "2026-11-27"
+    "url": "https://www.theguardian.com/technology/2026/nov/26/employers-do-you-have-concerns-about-the-rollout-of-muse-and-other-ai-agents",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "art-140a281c41",
+    "chapitre_id": "si-technologies",
+    "titre": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
+    "date": "2026-11-26"
   },
   {
     "id": "art-8f59fcf158",
@@ -272,20 +344,28 @@
     "date": "2026-11-26"
   },
   {
-    "id": "art-14b311d8c9",
-    "chapitre_id": "management-rh",
-    "titre": "Employers: do you have concerns about the rollout of Muse and other AI agents?",
+    "id": "art-ae5493d152",
+    "chapitre_id": "si-technologies",
+    "titre": "Amazon to start selling cars in the UK next year",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/26/employers-do-you-have-concerns-about-the-rollout-of-muse-and-other-ai-agents",
-    "date": "2026-11-26"
+    "url": "https://www.theguardian.com/uk-news/2026/nov/25/amazon-motors-into-uk-car-market",
+    "date": "2026-11-25"
   },
   {
-    "id": "art-140a281c41",
+    "id": "art-bede548f51",
     "chapitre_id": "si-technologies",
-    "titre": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
+    "titre": "‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/26/jensen-huang-nvidia-tech",
-    "date": "2026-11-26"
+    "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "art-16004642bb",
+    "chapitre_id": "si-technologies",
+    "titre": "China-linked battery projects could receive UK funding despite security warnings",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/nov/25/china-battery-projects-uk-funding-security-warnings",
+    "date": "2026-11-25"
   },
   {
     "id": "art-165de24871",
@@ -344,38 +424,6 @@
     "date": "2026-11-25"
   },
   {
-    "id": "art-bb246a3f10",
-    "chapitre_id": "relations-internationales",
-    "titre": "Democrats must unite on AI regulation. Here’s our three-point plan | Nathan E Sanders and Bruce Schneier",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/25/democrats-ai-regulation-plan",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-ae5493d152",
-    "chapitre_id": "si-technologies",
-    "titre": "Amazon to start selling cars in the UK next year",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/uk-news/2026/nov/25/amazon-motors-into-uk-car-market",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-bede548f51",
-    "chapitre_id": "si-technologies",
-    "titre": "‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-16004642bb",
-    "chapitre_id": "si-technologies",
-    "titre": "China-linked battery projects could receive UK funding despite security warnings",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/25/china-battery-projects-uk-funding-security-warnings",
-    "date": "2026-11-25"
-  },
-  {
     "id": "art-091d93568e",
     "chapitre_id": "compta-audit",
     "titre": "Share your most outrageous experience when trying to rent a room in the UK",
@@ -390,30 +438,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/commentisfree/2026/nov/25/sustainable-fishing-conservation-charities-ecosystems-health",
     "date": "2026-11-25"
-  },
-  {
-    "id": "art-379006704c",
-    "chapitre_id": "production-marketing",
-    "titre": "Channel 4 hit as Unilever switches from TV to influencer marketing",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/media/2026/nov/24/channel-4-unilever-tv-influencer-marketing",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "art-2438464970",
-    "chapitre_id": "production-marketing",
-    "titre": "Meta launches Muse in UK – the AI agent that can do your Christmas shopping",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "art-9f976c330c",
-    "chapitre_id": "relations-internationales",
-    "titre": "Irish plan offers Burnham breakthrough on Made in Europe",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/24/uk-eu-made-in-europe-trade-cars-tariffs",
-    "date": "2026-11-24"
   },
   {
     "id": "art-ae2e8e2caf",
@@ -440,20 +464,20 @@
     "date": "2026-11-24"
   },
   {
-    "id": "art-fa4c230e3b",
+    "id": "art-379006704c",
     "chapitre_id": "production-marketing",
-    "titre": "Next data accessed in cyber breach",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cqj3kjr7ez3vo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-23"
+    "titre": "Channel 4 hit as Unilever switches from TV to influencer marketing",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/media/2026/nov/24/channel-4-unilever-tv-influencer-marketing",
+    "date": "2026-11-24"
   },
   {
-    "id": "art-4d75135fe6",
+    "id": "art-2438464970",
     "chapitre_id": "production-marketing",
-    "titre": "Next issues cyber-attack warning after ‘benign’ data accessed by hackers",
+    "titre": "Meta launches Muse in UK – the AI agent that can do your Christmas shopping",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/23/next-issues-cyber-attack-warning-after-benign-data-accessed-by-hackers",
-    "date": "2026-11-23"
+    "url": "https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping",
+    "date": "2026-11-24"
   },
   {
     "id": "art-8fce329df4",
@@ -470,14 +494,6 @@
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
     "date": "2026-11-23"
-  },
-  {
-    "id": "art-414e7c0b89",
-    "chapitre_id": "production-marketing",
-    "titre": "‘I don’t blame any woman for being sucked in’: how the wellness industry is cynically exploiting menopause",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/society/2026/nov/22/wellness-industry-cynically-exploiting-menopause-women",
-    "date": "2026-11-22"
   },
   {
     "id": "art-cd078dd643",
@@ -648,14 +664,6 @@
     "date": "2026-11-18"
   },
   {
-    "id": "art-daa9959cb1",
-    "chapitre_id": "management-rh",
-    "titre": "Nvidia doubles revenue as board says it does not intend to reinstate Jensen Huang",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/17/nvidia-third-quarter-revenue-jensen-huang",
-    "date": "2026-11-17"
-  },
-  {
     "id": "art-6e9d48136a",
     "chapitre_id": "compta-audit",
     "titre": "Accounting student’s AI cheating sparks South Korean exam furore",
@@ -678,14 +686,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/football/2026/nov/16/fifa-waits-european-football-clubs-plan-global",
     "date": "2026-11-16"
-  },
-  {
-    "id": "art-2460d1d60c",
-    "chapitre_id": "management-rh",
-    "titre": "‘Jensen Huang lost his mind’: how AI’s smartest man fell for the world’s oldest trick",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/14/jensen-huang-affair-nvidia-nightmare",
-    "date": "2026-11-15"
   },
   {
     "id": "art-8d97e7c648",
