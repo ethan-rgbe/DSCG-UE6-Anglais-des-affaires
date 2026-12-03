@@ -1,5 +1,21 @@
 [
   {
+    "id": "art-0eb7b02626",
+    "chapitre_id": "finance",
+    "titre": "Buffett family foundations face $8bn annual giveaway",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "art-b9bc04694c",
+    "chapitre_id": "production-marketing",
+    "titre": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03"
+  },
+  {
     "id": "art-df1151d39d",
     "chapitre_id": "finance",
     "titre": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
@@ -40,84 +56,124 @@
     "date": "2026-12-02"
   },
   {
-    "id": "art-0ded5926e6",
+    "id": "art-f4daa764d5",
     "chapitre_id": "finance",
-    "titre": "Thames Water's lenders submit last ditch rescue plan",
+    "titre": "Decision on Rosebank oil field likely to be pushed into next year",
     "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-01"
+    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-a3b27530f1",
+    "id": "art-6db1e2d519",
     "chapitre_id": "finance",
-    "titre": "Below-inflation public sector pay would be a 'disgrace', union says",
+    "titre": "Open second bank account in case of cyber shutdown, Britons told",
     "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-01"
+    "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-f5b4375853",
+    "id": "art-985d1792a2",
     "chapitre_id": "finance",
-    "titre": "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority",
-    "date": "2026-12-01"
+    "titre": "Where will Warren Buffett's billions go?",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-fe2606cddc",
+    "id": "art-2afbe20c64",
     "chapitre_id": "finance",
-    "titre": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
-    "date": "2026-12-01"
+    "titre": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-244c8b3aac",
+    "id": "art-ef45019e63",
     "chapitre_id": "finance",
-    "titre": "UK annual house price growth flatlines in weakest performance in nearly three years",
+    "titre": "Rosebank oilfield decision likely to be postponed until 2027",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide",
-    "date": "2026-12-01"
+    "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-a337c2ea5f",
+    "id": "art-1b92348a41",
     "chapitre_id": "finance",
-    "titre": "It’s time for Burnham to choose his poison at Thames Water | Nils Pratley",
+    "titre": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/01/time-for-burnham-to-choose-thames-water",
-    "date": "2026-12-01"
+    "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-709269199a",
+    "id": "art-c14b4587e0",
     "chapitre_id": "finance",
-    "titre": "Cop31 was a failure, and a disaster for us in the global south. Britain can put things right | Mohamed Adow",
+    "titre": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/01/cop-31-failure-andy-burnham-ed-miliband-labour-climate-crisis",
-    "date": "2026-12-01"
+    "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-f585d31836",
+    "id": "art-b9e74bf69e",
     "chapitre_id": "finance",
-    "titre": "Struggling builder Crest Nicholson gets two more months to strike debt deal",
+    "titre": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/01/crest-nicholson-debt-deal-shares-banking-covenants",
-    "date": "2026-12-01"
+    "url": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-d3e4667efb",
+    "id": "art-4b58babc44",
     "chapitre_id": "finance",
-    "titre": "UK defence spending exceeded cold war peak as it rose to £70.5bn in 2025, thinktank says",
+    "titre": "Don’t bet your house and prioritise saving: Warren Buffett’s best money tips",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/politics/2026/dec/01/uk-defence-spending-exceeded-cold-war-peak-rose-2025-thinktank",
-    "date": "2026-12-01"
+    "url": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
+    "date": "2026-12-02"
   },
   {
-    "id": "art-358925340c",
-    "chapitre_id": "finance",
-    "titre": "Christine Lagarde set to be named as chair of Davos organiser WEF",
+    "id": "art-66cfb39db0",
+    "chapitre_id": "production-marketing",
+    "titre": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/world/2026/dec/01/christine-lagarde-chair-wef-world-economic-forum-ecb",
-    "date": "2026-12-01"
+    "url": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "art-4e14f2a4f8",
+    "chapitre_id": "relations-internationales",
+    "titre": "‘Anybody could be in here. Nobody cares’: how Wetherspoons survives the culture wars – despite the Tim Martin effect",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/02/how-wetherspoons-survives-culture-wars-tim-martin-effect",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "art-f44ecce7ce",
+    "chapitre_id": "relations-internationales",
+    "titre": "US Republican lawmaker accuses Nvidia CEO Jensen Huang of 'wilful blindness' – video",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/video/2026/dec/02/us-republican-lawmaker-accuses-nvidia-ceo-jensen-huang-of-wilful-blindness-video",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "art-89e461bb48",
+    "chapitre_id": "si-technologies",
+    "titre": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "art-32c6a19611",
+    "chapitre_id": "si-technologies",
+    "titre": "Did Anthropic just break encryption? – podcast",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "art-e64caa3d20",
+    "chapitre_id": "management-rh",
+    "titre": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai",
+    "date": "2026-12-02"
   },
   {
     "id": "art-897b65be41",
@@ -158,14 +214,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
     "date": "2026-12-01"
-  },
-  {
-    "id": "art-ca5997015f",
-    "chapitre_id": "management-rh",
-    "titre": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
-    "date": "2026-11-30"
   },
   {
     "id": "art-ccabe31084",
@@ -216,6 +264,22 @@
     "date": "2026-11-30"
   },
   {
+    "id": "art-ca5997015f",
+    "chapitre_id": "management-rh",
+    "titre": "Aviation body launches investigation after ex-boss had relationship with employee and bought Scottish island with her",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/nov/30/global-aviation-body-iata-investigation-willie-walsh",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "art-78160432e2",
+    "chapitre_id": "si-technologies",
+    "titre": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2026/nov/29/something-for-you-how-criminals-are-faking-royal-mails-missed-delivery-card",
+    "date": "2026-11-29"
+  },
+  {
     "id": "art-0dcef41fe7",
     "chapitre_id": "management-rh",
     "titre": "Help Neets into work or education to limit impact of shrinking population, experts say",
@@ -229,14 +293,6 @@
     "titre": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
-    "date": "2026-11-29"
-  },
-  {
-    "id": "art-78160432e2",
-    "chapitre_id": "si-technologies",
-    "titre": "‘Something for you’ … how criminals are faking Royal Mail’s missed delivery card",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/nov/29/something-for-you-how-criminals-are-faking-royal-mails-missed-delivery-card",
     "date": "2026-11-29"
   },
   {
@@ -264,14 +320,6 @@
     "date": "2026-11-28"
   },
   {
-    "id": "art-cbc33bf5ff",
-    "chapitre_id": "management-rh",
-    "titre": "OpenAI countersues Apple for allegedly stealing trade secrets",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
-    "date": "2026-11-27"
-  },
-  {
     "id": "art-b69603ed7d",
     "chapitre_id": "production-marketing",
     "titre": "‘Punched in the guts’: Poundland staff left reeling as it goes into administration",
@@ -296,12 +344,12 @@
     "date": "2026-11-27"
   },
   {
-    "id": "art-14b311d8c9",
+    "id": "art-cbc33bf5ff",
     "chapitre_id": "management-rh",
-    "titre": "Employers: do you have concerns about the rollout of Muse and other AI agents?",
+    "titre": "OpenAI countersues Apple for allegedly stealing trade secrets",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/26/employers-do-you-have-concerns-about-the-rollout-of-muse-and-other-ai-agents",
-    "date": "2026-11-26"
+    "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+    "date": "2026-11-27"
   },
   {
     "id": "art-8f59fcf158",
@@ -392,6 +440,14 @@
     "date": "2026-11-26"
   },
   {
+    "id": "art-14b311d8c9",
+    "chapitre_id": "management-rh",
+    "titre": "Employers: do you have concerns about the rollout of Muse and other AI agents?",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/nov/26/employers-do-you-have-concerns-about-the-rollout-of-muse-and-other-ai-agents",
+    "date": "2026-11-26"
+  },
+  {
     "id": "art-165de24871",
     "chapitre_id": "production-marketing",
     "titre": "Why has Poundland collapsed and what happens next?",
@@ -405,30 +461,6 @@
     "titre": "Poundland collapses into administration, putting 12,000 jobs at risk",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-0cd7868fa5",
-    "chapitre_id": "production-marketing",
-    "titre": "‘Nature’s Ozempic’: oat sales soar as shoppers seek out foods that mimic effect of GLP-1s",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/25/natures-ozempic-oat-sales-soar-shoppers-seek-out-foods-mimic-effect-glp-1s",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-08800a33be",
-    "chapitre_id": "relations-internationales",
-    "titre": "US proposes new tariffs on 14 trading partners, including China, Japan and the EU – business live",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/live/2026/nov/25/rise-energy-bills-britain-2166-impossible-high-millions-households-stocks-tumble-as-ai-rally-fizzles-live-updates",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-96a8d0142e",
-    "chapitre_id": "relations-internationales",
-    "titre": "How datacentres are driving an illegal mining rush in the Amazon ‘more devastating than gold’",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/global-development/2026/nov/25/tin-cassiterite-brazil-amazon-illegal-mining-datacentres-evs",
     "date": "2026-11-25"
   },
   {
@@ -472,22 +504,6 @@
     "date": "2026-11-25"
   },
   {
-    "id": "art-ae2e8e2caf",
-    "chapitre_id": "management-rh",
-    "titre": "Trump made up to $15m on Nvidia stock after Huang’s return",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
-    "date": "2026-11-24"
-  },
-  {
-    "id": "art-379006704c",
-    "chapitre_id": "production-marketing",
-    "titre": "Channel 4 hit as Unilever switches from TV to influencer marketing",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/media/2026/nov/24/channel-4-unilever-tv-influencer-marketing",
-    "date": "2026-11-24"
-  },
-  {
     "id": "art-a80b129c68",
     "chapitre_id": "si-technologies",
     "titre": "‘The mistake has been corrected’: end of Jensen Huang’s brief walk in the wilderness",
@@ -504,12 +520,12 @@
     "date": "2026-11-24"
   },
   {
-    "id": "art-8fce329df4",
+    "id": "art-ae2e8e2caf",
     "chapitre_id": "management-rh",
-    "titre": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-23"
+    "titre": "Trump made up to $15m on Nvidia stock after Huang’s return",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
+    "date": "2026-11-24"
   },
   {
     "id": "art-f2571879ac",
@@ -520,12 +536,12 @@
     "date": "2026-11-23"
   },
   {
-    "id": "art-cd078dd643",
+    "id": "art-8fce329df4",
     "chapitre_id": "management-rh",
-    "titre": "CEO of funding agency for UK science and research criticised by union over cuts",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/education/2026/nov/22/prospect-union-leader-uk-funding-agency-science-research-ukri",
-    "date": "2026-11-22"
+    "titre": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-11-23"
   },
   {
     "id": "art-0ea430def4",
@@ -536,12 +552,12 @@
     "date": "2026-11-22"
   },
   {
-    "id": "art-d057a4ec01",
+    "id": "art-cd078dd643",
     "chapitre_id": "management-rh",
-    "titre": "Telegraph departures signal concerns over direction under Axel Springer’s ownership",
+    "titre": "CEO of funding agency for UK science and research criticised by union over cuts",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/media/2026/nov/21/telegraph-departures-direction-axel-springer-ownership",
-    "date": "2026-11-21"
+    "url": "https://www.theguardian.com/education/2026/nov/22/prospect-union-leader-uk-funding-agency-science-research-ukri",
+    "date": "2026-11-22"
   },
   {
     "id": "art-8e797836f2",
@@ -552,19 +568,11 @@
     "date": "2026-11-21"
   },
   {
-    "id": "art-e278e81518",
-    "chapitre_id": "si-technologies",
-    "titre": "I’m a priest. Silicon Valley’s search for the ‘soul’ of AI is deeply troubling | Rev Kevin Deal",
+    "id": "art-d057a4ec01",
+    "chapitre_id": "management-rh",
+    "titre": "Telegraph departures signal concerns over direction under Axel Springer’s ownership",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/21/silicon-valleys-ai-soul-search",
-    "date": "2026-11-21"
-  },
-  {
-    "id": "art-efb1808833",
-    "chapitre_id": "si-technologies",
-    "titre": "Can AI really help spot Black Friday deals? We put it to the test",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
+    "url": "https://www.theguardian.com/media/2026/nov/21/telegraph-departures-direction-axel-springer-ownership",
     "date": "2026-11-21"
   },
   {
@@ -637,14 +645,6 @@
     "titre": "Republicans could expedite bill to make big oil immune to lawsuits, warn experts",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/us-news/2026/nov/18/big-oil-immunity-bill-climate",
-    "date": "2026-11-18"
-  },
-  {
-    "id": "art-59934b2034",
-    "chapitre_id": "management-rh",
-    "titre": "We made GTA 6, the world’s biggest video game – we should have working conditions to match | Nestor Uriarte",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/18/gta-6-grand-theft-auto-vi-rockstar-employees-union-recognition",
     "date": "2026-11-18"
   },
   {
