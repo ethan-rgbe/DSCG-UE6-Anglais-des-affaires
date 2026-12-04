@@ -1,10 +1,162 @@
 [
   {
+    "id": "art-d30471c9f1",
+    "chapitre_id": "finance",
+    "titre": "OECD upgrades UK growth outlook but  says inflation risks remain",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-79520cdcc4",
+    "chapitre_id": "finance",
+    "titre": "Number of billionaires hits record high, banking giant says",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-547d7537da",
+    "chapitre_id": "finance",
+    "titre": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-1e601d858b",
+    "chapitre_id": "finance",
+    "titre": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-4f5bd0c1e5",
+    "chapitre_id": "finance",
+    "titre": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-a91ef63331",
+    "chapitre_id": "finance",
+    "titre": "Why unhappy US consumers are spending $17.5m every minute",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-4cd0515ec9",
+    "chapitre_id": "finance",
+    "titre": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-6ec756407c",
+    "chapitre_id": "finance",
+    "titre": "What separated Warren Buffett from today’s billionaires? He had a sense of shame | Moira Donegan",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-b394d7da15",
+    "chapitre_id": "finance",
+    "titre": "US economy unexpectedly loses 6,000 jobs in November",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-466023f000",
+    "chapitre_id": "finance",
+    "titre": "Buffett’s ‘one of a kind’ example for investors",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-f80a28ec74",
+    "chapitre_id": "finance",
+    "titre": "Wall Street set to slide after new AI fears spook investors",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-c2893823fc",
+    "chapitre_id": "production-marketing",
+    "titre": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-73793493a7",
+    "chapitre_id": "relations-internationales",
+    "titre": "The chancellor wants us all to fix our energy bills. But what’s the best deal for you?",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2026/dec/04/the-chancellor-wants-us-all-to-fix-our-energy-bills-but-whats-the-best-deal-for-you",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-3a1c9d876e",
+    "chapitre_id": "relations-internationales",
+    "titre": "The German machinery exporter caught in a Kremlin money laundering scheme",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/4ade6eb1-c986-4fce-8008-e7d716693dda?syn-25a6b1a6=1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-1b3e322726",
+    "chapitre_id": "si-technologies",
+    "titre": "Trump seems more than willing to hand control to the Huang gang",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-f56f8cd8c7",
+    "chapitre_id": "si-technologies",
+    "titre": "OpenAI and Anthropic disclosures triggered US encryption warning",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
+    "date": "2026-12-04"
+  },
+  {
     "id": "art-0eb7b02626",
     "chapitre_id": "finance",
     "titre": "Buffett family foundations face $8bn annual giveaway",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "art-aec2c2c7f0",
+    "chapitre_id": "finance",
+    "titre": "The six biggest moments from Jensen Huang’s grilling in Congress",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "art-e95cdf5514",
+    "chapitre_id": "finance",
+    "titre": "Sure, the Greens would win seats if Labour approves Rosebank. But the climate vandals would win too | Zack Polanski",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/03/greens-win-seats-labour-rosebank-climate-vandals",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "art-a2738ba648",
+    "chapitre_id": "finance",
+    "titre": "Has AI cracked encryption? - The Latest",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
     "date": "2026-12-03"
   },
   {
@@ -16,116 +168,60 @@
     "date": "2026-12-03"
   },
   {
-    "id": "art-df1151d39d",
-    "chapitre_id": "finance",
-    "titre": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "art-bdc74c629d",
-    "chapitre_id": "finance",
-    "titre": "Warren Buffett: Key milestones in the life of the billionaire investor",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "art-26aef3d0e1",
-    "chapitre_id": "finance",
-    "titre": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+    "id": "art-53af4e3444",
+    "chapitre_id": "production-marketing",
+    "titre": "Why Norway’s retailers are picking up the tab for coastal cleanups in one of the most remote places in the world",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
-    "date": "2026-12-02"
+    "url": "https://www.theguardian.com/environment/2026/dec/03/why-norways-retailers-are-picking-up-the-tab-for-coastal-cleanups-in-one-of-the-most-remote-places-in-the-world",
+    "date": "2026-12-03"
   },
   {
-    "id": "art-b3dd507e0d",
-    "chapitre_id": "finance",
-    "titre": "Warren Buffett, America’s legendary investor, dies at 96",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-    "date": "2026-12-02"
+    "id": "art-f2b6507cdb",
+    "chapitre_id": "si-technologies",
+    "titre": "What are the concerns about encryption and what secrets are at stake?",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+    "date": "2026-12-03"
   },
   {
-    "id": "art-d68748db41",
-    "chapitre_id": "finance",
-    "titre": "Warren Buffett, investor and philanthropist, 1930-2026",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
-    "date": "2026-12-02"
+    "id": "art-e95f45a35f",
+    "chapitre_id": "si-technologies",
+    "titre": "Is the UK government prepared for an AI attack? – podcast",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+    "date": "2026-12-03"
   },
   {
-    "id": "art-f4daa764d5",
-    "chapitre_id": "finance",
-    "titre": "Decision on Rosebank oil field likely to be pushed into next year",
+    "id": "art-43fec5ea23",
+    "chapitre_id": "management-rh",
+    "titre": "Electricity grid operator boss resigns as government backs fresh leadership",
     "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02"
+    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-03"
   },
   {
-    "id": "art-6db1e2d519",
-    "chapitre_id": "finance",
-    "titre": "Open second bank account in case of cyber shutdown, Britons told",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "art-985d1792a2",
-    "chapitre_id": "finance",
-    "titre": "Where will Warren Buffett's billions go?",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "art-2afbe20c64",
-    "chapitre_id": "finance",
-    "titre": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "art-ef45019e63",
-    "chapitre_id": "finance",
-    "titre": "Rosebank oilfield decision likely to be postponed until 2027",
+    "id": "art-2e319678e3",
+    "chapitre_id": "management-rh",
+    "titre": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/politics/2026/dec/02/rosebank-oilfield-decision-likely-postponed-2027",
-    "date": "2026-12-02"
+    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+    "date": "2026-12-03"
   },
   {
-    "id": "art-1b92348a41",
-    "chapitre_id": "finance",
-    "titre": "Britons should open two bank accounts in case of AI cyber-attacks, says minister",
+    "id": "art-483922fca7",
+    "chapitre_id": "compta-audit",
+    "titre": "New York city council passes legislation banning fastest ebikes",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks",
-    "date": "2026-12-02"
+    "url": "https://www.theguardian.com/us-news/2026/dec/03/ebike-restrictions-new-york-city",
+    "date": "2026-12-03"
   },
   {
-    "id": "art-c14b4587e0",
-    "chapitre_id": "finance",
-    "titre": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+    "id": "art-764c6f16f1",
+    "chapitre_id": "rse-gouvernance",
+    "titre": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "art-b9e74bf69e",
-    "chapitre_id": "finance",
-    "titre": "Builder Berkeley warns of market challenges as UK house hunters struggle to afford homes",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/02/builder-berkeley-market-challenges-uk-house-hunters-struggle-to-afford-homes",
-    "date": "2026-12-02"
-  },
-  {
-    "id": "art-4b58babc44",
-    "chapitre_id": "finance",
-    "titre": "Don’t bet your house and prioritise saving: Warren Buffett’s best money tips",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/02/go-long-and-dont-bet-your-house-warren-buffett-best-investment-tips",
-    "date": "2026-12-02"
+    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
+    "date": "2026-12-03"
   },
   {
     "id": "art-66cfb39db0",
@@ -416,22 +512,6 @@
     "date": "2026-11-26"
   },
   {
-    "id": "art-286fac798f",
-    "chapitre_id": "relations-internationales",
-    "titre": "China hits back at Trump tariff threat",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/31ae0162-f946-4e2c-b656-1930baea19d0?syn-25a6b1a6=1",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "art-c331218a77",
-    "chapitre_id": "relations-internationales",
-    "titre": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-26"
-  },
-  {
     "id": "art-140a281c41",
     "chapitre_id": "si-technologies",
     "titre": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
@@ -446,22 +526,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/technology/2026/nov/26/employers-do-you-have-concerns-about-the-rollout-of-muse-and-other-ai-agents",
     "date": "2026-11-26"
-  },
-  {
-    "id": "art-165de24871",
-    "chapitre_id": "production-marketing",
-    "titre": "Why has Poundland collapsed and what happens next?",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/videos/ckregn0gq2ydo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-ff16e47c0d",
-    "chapitre_id": "production-marketing",
-    "titre": "Poundland collapses into administration, putting 12,000 jobs at risk",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/25/poundland-administration-jobs-at-risk-gordon-brothers",
-    "date": "2026-11-25"
   },
   {
     "id": "art-ae5493d152",
@@ -512,28 +576,12 @@
     "date": "2026-11-24"
   },
   {
-    "id": "art-83c9219e60",
-    "chapitre_id": "si-technologies",
-    "titre": "The Nvidia case is just the latest episode of Trump disregarding intelligence",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/24/nvidia-trump-huang-intelligence",
-    "date": "2026-11-24"
-  },
-  {
     "id": "art-ae2e8e2caf",
     "chapitre_id": "management-rh",
     "titre": "Trump made up to $15m on Nvidia stock after Huang’s return",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market",
     "date": "2026-11-24"
-  },
-  {
-    "id": "art-f2571879ac",
-    "chapitre_id": "si-technologies",
-    "titre": "How important are Nvidia and Jensen Huang to the US economy?",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-23"
   },
   {
     "id": "art-8fce329df4",
@@ -544,28 +592,12 @@
     "date": "2026-11-23"
   },
   {
-    "id": "art-0ea430def4",
-    "chapitre_id": "si-technologies",
-    "titre": "Howard Lutnick has been Trump’s ally for decades. His ties to Nvidia may spell his downfall",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/nov/22/howard-lutnick-nvidia-china",
-    "date": "2026-11-22"
-  },
-  {
     "id": "art-cd078dd643",
     "chapitre_id": "management-rh",
     "titre": "CEO of funding agency for UK science and research criticised by union over cuts",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/education/2026/nov/22/prospect-union-leader-uk-funding-agency-science-research-ukri",
     "date": "2026-11-22"
-  },
-  {
-    "id": "art-8e797836f2",
-    "chapitre_id": "si-technologies",
-    "titre": "‘Little room for error’: what a debt-laden cloud computing company says about the AI boom",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom",
-    "date": "2026-11-21"
   },
   {
     "id": "art-d057a4ec01",
@@ -624,28 +656,12 @@
     "date": "2026-11-19"
   },
   {
-    "id": "art-32b5bb21e3",
-    "chapitre_id": "management-rh",
-    "titre": "In an authoritarian economy, Jensen Huang may be too big to fail | Robert Reich",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/19/jensen-huang-authoritarian-economy",
-    "date": "2026-11-19"
-  },
-  {
     "id": "art-edc7b11d3a",
     "chapitre_id": "rse-gouvernance",
     "titre": "Leftover pumpkins help deliver 1,000th free meal",
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/c6x29jxgkjpno?at_medium=RSS&at_campaign=rss",
     "date": "2026-11-19"
-  },
-  {
-    "id": "art-ff3942ae62",
-    "chapitre_id": "management-rh",
-    "titre": "Republicans could expedite bill to make big oil immune to lawsuits, warn experts",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/nov/18/big-oil-immunity-bill-climate",
-    "date": "2026-11-18"
   },
   {
     "id": "art-c36c6bd432",
@@ -768,14 +784,6 @@
     "date": "2026-11-05"
   },
   {
-    "id": "art-08e26fbfbc",
-    "chapitre_id": "rse-gouvernance",
-    "titre": "The Guardian view on EU ‘Made in Europe’ rules: a fatal blow to Brexiter delusions | Editorial",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/nov/04/the-guardian-view-on-eu-made-in-europe-rules-a-fatal-blow-to-brexiter-delusions",
-    "date": "2026-11-04"
-  },
-  {
     "id": "art-9b660e92a9",
     "chapitre_id": "compta-audit",
     "titre": "Ministers explore how to stop regional leaders misusing planned new spending powers",
@@ -830,13 +838,5 @@
     "source": "Financial Times",
     "url": "https://www.ft.com/content/70e8e4e6-def9-4683-9aa3-4bf7351474e4?syn-25a6b1a6=1",
     "date": "2026-09-03"
-  },
-  {
-    "id": "art-fc3b4e4c27",
-    "chapitre_id": "compta-audit",
-    "titre": "Almost half of world’s farmers poisoned by pesticides every year, experts find",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/environment/2026/sep/02/50-per-cent-world-farmers-poisoned-pesticides-every-year-experts",
-    "date": "2026-09-02"
   }
 ]
