@@ -1,5 +1,37 @@
 [
   {
+    "id": "art-1924e6cb55",
+    "chapitre_id": "finance",
+    "titre": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "art-13f18c9c52",
+    "chapitre_id": "relations-internationales",
+    "titre": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "art-93c4d0221b",
+    "chapitre_id": "relations-internationales",
+    "titre": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "art-91f04fa96d",
+    "chapitre_id": "management-rh",
+    "titre": "FT journalists escalate row over order to return to office four days a week",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+    "date": "2026-12-05"
+  },
+  {
     "id": "art-d30471c9f1",
     "chapitre_id": "finance",
     "titre": "OECD upgrades UK growth outlook but  says inflation risks remain",
@@ -88,6 +120,30 @@
     "date": "2026-12-04"
   },
   {
+    "id": "art-dfe69008c7",
+    "chapitre_id": "finance",
+    "titre": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-c3940aaf65",
+    "chapitre_id": "finance",
+    "titre": "Wetherspoon pubs offer good value, if you forget about Brexit | Letters",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/04/jd-wetherspoon-pubs-offer-good-value-if-you-forget-about-brexit",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-b46fa73929",
+    "chapitre_id": "finance",
+    "titre": "London’s FTSE 100 breaks through 11,000-point barrier for first time",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/04/london-ftse-100-breaks-11000-point-barrier-first-time",
+    "date": "2026-12-04"
+  },
+  {
     "id": "art-c2893823fc",
     "chapitre_id": "production-marketing",
     "titre": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
@@ -112,6 +168,14 @@
     "date": "2026-12-04"
   },
   {
+    "id": "art-acc41f790d",
+    "chapitre_id": "relations-internationales",
+    "titre": "British people are ‘ready to talk’ about closer EU ties, says Louise Haigh",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-labour-must-seek-closer-ties-eu-despite-fraught-debates",
+    "date": "2026-12-04"
+  },
+  {
     "id": "art-1b3e322726",
     "chapitre_id": "si-technologies",
     "titre": "Trump seems more than willing to hand control to the Huang gang",
@@ -128,36 +192,44 @@
     "date": "2026-12-04"
   },
   {
-    "id": "art-0eb7b02626",
-    "chapitre_id": "finance",
-    "titre": "Buffett family foundations face $8bn annual giveaway",
+    "id": "art-e7b1025e69",
+    "chapitre_id": "si-technologies",
+    "titre": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-8cf5b5a2e6",
+    "chapitre_id": "si-technologies",
+    "titre": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-2b258c92e6",
+    "chapitre_id": "si-technologies",
+    "titre": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "art-8fb62318b7",
+    "chapitre_id": "si-technologies",
+    "titre": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
     "source": "Financial Times",
-    "url": "https://www.ft.com/content/321a1120-a3ec-43b1-8ab6-805f7711237b?syn-25a6b1a6=1",
-    "date": "2026-12-03"
+    "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+    "date": "2026-12-04"
   },
   {
-    "id": "art-aec2c2c7f0",
-    "chapitre_id": "finance",
-    "titre": "The six biggest moments from Jensen Huang’s grilling in Congress",
+    "id": "art-16be707787",
+    "chapitre_id": "management-rh",
+    "titre": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "art-e95cdf5514",
-    "chapitre_id": "finance",
-    "titre": "Sure, the Greens would win seats if Labour approves Rosebank. But the climate vandals would win too | Zack Polanski",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/03/greens-win-seats-labour-rosebank-climate-vandals",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "art-a2738ba648",
-    "chapitre_id": "finance",
-    "titre": "Has AI cracked encryption? - The Latest",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
-    "date": "2026-12-03"
+    "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+    "date": "2026-12-04"
   },
   {
     "id": "art-b9bc04694c",
@@ -488,30 +560,6 @@
     "date": "2026-11-26"
   },
   {
-    "id": "art-27d0f525dd",
-    "chapitre_id": "relations-internationales",
-    "titre": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "art-95ba70ff21",
-    "chapitre_id": "relations-internationales",
-    "titre": "The dhow builders crafting giant historic ships in India – in pictures",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/environment/2026/nov/26/tradition-giant-ships-india-shipbuilders-mandvi",
-    "date": "2026-11-26"
-  },
-  {
-    "id": "art-b63ff3c4fd",
-    "chapitre_id": "relations-internationales",
-    "titre": "Nvidia halts chip shipments to south-east Asia",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1",
-    "date": "2026-11-26"
-  },
-  {
     "id": "art-140a281c41",
     "chapitre_id": "si-technologies",
     "titre": "A vocal cohort of tech leaders celebrates Huang’s Nvidia return, but others are keeping quiet",
@@ -528,30 +576,6 @@
     "date": "2026-11-26"
   },
   {
-    "id": "art-ae5493d152",
-    "chapitre_id": "si-technologies",
-    "titre": "Amazon to start selling cars in the UK next year",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/uk-news/2026/nov/25/amazon-motors-into-uk-car-market",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-bede548f51",
-    "chapitre_id": "si-technologies",
-    "titre": "‘It’s been really a mess’: Meta insiders concerned over push to AI content moderation",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/25/meta-insiders-concerned-push-to-ai-content-moderation",
-    "date": "2026-11-25"
-  },
-  {
-    "id": "art-16004642bb",
-    "chapitre_id": "si-technologies",
-    "titre": "China-linked battery projects could receive UK funding despite security warnings",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/25/china-battery-projects-uk-funding-security-warnings",
-    "date": "2026-11-25"
-  },
-  {
     "id": "art-091d93568e",
     "chapitre_id": "compta-audit",
     "titre": "Share your most outrageous experience when trying to rent a room in the UK",
@@ -566,14 +590,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/commentisfree/2026/nov/25/sustainable-fishing-conservation-charities-ecosystems-health",
     "date": "2026-11-25"
-  },
-  {
-    "id": "art-a80b129c68",
-    "chapitre_id": "si-technologies",
-    "titre": "‘The mistake has been corrected’: end of Jensen Huang’s brief walk in the wilderness",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/24/mistake-corrected-jensen-huang-resinstated-nvidia-analysis",
-    "date": "2026-11-24"
   },
   {
     "id": "art-ae2e8e2caf",
@@ -637,22 +653,6 @@
     "titre": "McDonald's sex abuse: 'They were waiting for the younger girls to turn 18'",
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/c6x2eve321jno?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "art-a995c33de1",
-    "chapitre_id": "management-rh",
-    "titre": "BAE to slash 1,000 jobs across head office and air business",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/19/bae-to-slash-1000-jobs-across-head-office-and-air-business-to-streamline-orders",
-    "date": "2026-11-19"
-  },
-  {
-    "id": "art-5cdd8ef9a5",
-    "chapitre_id": "management-rh",
-    "titre": "Flexibility more important to jobseekers than pay, global survey finds",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/nov/19/flexibility-more-important-to-jobseekers-than-pay-global-survey-finds",
     "date": "2026-11-19"
   },
   {
