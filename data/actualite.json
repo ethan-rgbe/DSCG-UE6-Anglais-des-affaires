@@ -1,5 +1,117 @@
 [
   {
+    "id": "art-9b6061cc78",
+    "chapitre_id": "finance",
+    "titre": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-5b7ca63d52",
+    "chapitre_id": "finance",
+    "titre": "New 23-hour-a-day Wall Street trading kicks off",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-aebbce45e5",
+    "chapitre_id": "finance",
+    "titre": "What does Bezos investment mean for Liverpool?",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-0c8a53feaa",
+    "chapitre_id": "finance",
+    "titre": "UK Treasury to scrap paper shares held by 1m investors",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-1cb362afdb",
+    "chapitre_id": "finance",
+    "titre": "UK house prices rise but market remains subdued, says Lloyds",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2026/dec/07/uk-housing-market-returns-to-growth-but-house-prices-remain-subdued-says-lloyds",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-20fd445cf4",
+    "chapitre_id": "finance",
+    "titre": "The bond yield that rules the world",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/1d222396-7af9-45f5-a2b7-92e50b906f67?syn-25a6b1a6=1",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-8656bb23ad",
+    "chapitre_id": "finance",
+    "titre": "Greg Brockman steps out of Altman’s shadow at OpenAI",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/e75dabaf-1e94-41b7-8d85-8e10d5e69cf8?syn-25a6b1a6=1",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-256a016885",
+    "chapitre_id": "finance",
+    "titre": "Nvidia shares fall 5% after delay to quarterly report",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-76d7e3a4ad",
+    "chapitre_id": "relations-internationales",
+    "titre": "Report calls for government spending transparency",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-b910ff7777",
+    "chapitre_id": "management-rh",
+    "titre": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-d1f0f31e2c",
+    "chapitre_id": "management-rh",
+    "titre": "Accenture fires Americas chief over relationship with employee",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-41f2827811",
+    "chapitre_id": "si-technologies",
+    "titre": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-80afde7e86",
+    "chapitre_id": "rse-gouvernance",
+    "titre": "Gloom deepens in German car industry as orders slump",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-1369886550",
+    "chapitre_id": "rse-gouvernance",
+    "titre": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain",
+    "date": "2026-12-07"
+  },
+  {
     "id": "art-05348c9c64",
     "chapitre_id": "finance",
     "titre": "Do you need a back-up bank account? Why millions of people already have one",
@@ -56,22 +168,6 @@
     "date": "2026-12-06"
   },
   {
-    "id": "art-edcea562ff",
-    "chapitre_id": "finance",
-    "titre": "The mighty dollar is back",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "art-1231bac298",
-    "chapitre_id": "finance",
-    "titre": "Wall Street prepares to pull an all-nighter on stock trading",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
-    "date": "2026-12-06"
-  },
-  {
     "id": "art-2d93afaa9b",
     "chapitre_id": "relations-internationales",
     "titre": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart",
@@ -112,6 +208,14 @@
     "date": "2026-12-06"
   },
   {
+    "id": "art-d934d73c06",
+    "chapitre_id": "production-marketing",
+    "titre": "UK’s online creators risk losing audience trust by flouting ad rules, report warns",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/media/2026/dec/06/online-creators-risk-losing-audience-trust-by-flouting-ad-rules-report-warns",
+    "date": "2026-12-06"
+  },
+  {
     "id": "art-0123339129",
     "chapitre_id": "si-technologies",
     "titre": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
@@ -126,22 +230,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
     "date": "2026-12-06"
-  },
-  {
-    "id": "art-1924e6cb55",
-    "chapitre_id": "finance",
-    "titre": "Warren Buffett made billions - here's what you can learn from his approach to money",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-05"
-  },
-  {
-    "id": "art-015b76a64e",
-    "chapitre_id": "finance",
-    "titre": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-05"
   },
   {
     "id": "art-13f18c9c52",
@@ -168,11 +256,27 @@
     "date": "2026-12-05"
   },
   {
+    "id": "art-8b415dd9a8",
+    "chapitre_id": "production-marketing",
+    "titre": "Money Box",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/sounds/play/m003584k?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-05"
+  },
+  {
     "id": "art-c24dd9d0be",
     "chapitre_id": "si-technologies",
     "titre": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "art-ed84570214",
+    "chapitre_id": "si-technologies",
+    "titre": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
     "date": "2026-12-05"
   },
   {
@@ -182,38 +286,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
     "date": "2026-12-05"
-  },
-  {
-    "id": "art-d30471c9f1",
-    "chapitre_id": "finance",
-    "titre": "OECD upgrades UK growth outlook but  says inflation risks remain",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "art-79520cdcc4",
-    "chapitre_id": "finance",
-    "titre": "Number of billionaires hits record high, banking giant says",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "art-547d7537da",
-    "chapitre_id": "finance",
-    "titre": "UK’s FTSE 100 share index hits record high; US economy sheds jobs in November – business live",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates",
-    "date": "2026-12-04"
-  },
-  {
-    "id": "art-1e601d858b",
-    "chapitre_id": "finance",
-    "titre": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-    "date": "2026-12-04"
   },
   {
     "id": "art-73793493a7",
@@ -352,19 +424,19 @@
     "date": "2026-12-03"
   },
   {
-    "id": "art-483922fca7",
-    "chapitre_id": "compta-audit",
-    "titre": "New York city council passes legislation banning fastest ebikes",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/03/ebike-restrictions-new-york-city",
-    "date": "2026-12-03"
-  },
-  {
     "id": "art-764c6f16f1",
     "chapitre_id": "rse-gouvernance",
     "titre": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "art-483922fca7",
+    "chapitre_id": "compta-audit",
+    "titre": "New York city council passes legislation banning fastest ebikes",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/dec/03/ebike-restrictions-new-york-city",
     "date": "2026-12-03"
   },
   {
@@ -448,14 +520,6 @@
     "date": "2026-12-01"
   },
   {
-    "id": "art-6adb2852ac",
-    "chapitre_id": "si-technologies",
-    "titre": "The Guardian view on superintelligence: is AI becoming too big to slow down? | Editorial",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/01/the-guardian-view-on-superintelligence-is-ai-becoming-too-big-to-slow-down",
-    "date": "2026-12-01"
-  },
-  {
     "id": "art-41b2b093a2",
     "chapitre_id": "relations-internationales",
     "titre": "Chancellor to write to households advising them to fix energy bill tariffs",
@@ -501,14 +565,6 @@
     "titre": "A simple way Democrats can ease energy prices – and fight the climate crisis | Aaron Regunberg",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/commentisfree/2026/nov/30/democrats-energy-prices-climate-crisis",
-    "date": "2026-11-30"
-  },
-  {
-    "id": "art-4516044c9b",
-    "chapitre_id": "si-technologies",
-    "titre": "What is Anthropic’s encryption breakthrough and how will it affect data security?",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-encryption-algorithm-data-security-post-quantum-cryptography-claude-explainer",
     "date": "2026-11-30"
   },
   {
@@ -568,30 +624,6 @@
     "date": "2026-11-27"
   },
   {
-    "id": "art-14c7502ee3",
-    "chapitre_id": "production-marketing",
-    "titre": "‘If the bot gets it wrong, who’s liable?’ Retailers enter the unknown with AI shopping assistants on Black Friday",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/nov/27/retailers-ai-shopping-assistants-black-friday-brands-meta-muse",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "art-d6c9782311",
-    "chapitre_id": "production-marketing",
-    "titre": "Too old for soft toys? Tell that to kidults booking up the Harrods Jellycat cafe",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/lifeandstyle/2026/nov/27/jellycat-soft-toys-kidults-harrods-cafe-galerie-lafayette",
-    "date": "2026-11-27"
-  },
-  {
-    "id": "art-7940036035",
-    "chapitre_id": "relations-internationales",
-    "titre": "US announces new tariffs on host of countries including China",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-11-26"
-  },
-  {
     "id": "art-14b311d8c9",
     "chapitre_id": "management-rh",
     "titre": "Employers: do you have concerns about the rollout of Muse and other AI agents?",
@@ -600,19 +632,19 @@
     "date": "2026-11-26"
   },
   {
-    "id": "art-091d93568e",
-    "chapitre_id": "compta-audit",
-    "titre": "Share your most outrageous experience when trying to rent a room in the UK",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/nov/25/share-your-most-outrageous-experience-when-trying-to-rent-a-room-in-the-uk",
-    "date": "2026-11-25"
-  },
-  {
     "id": "art-43084425fc",
     "chapitre_id": "rse-gouvernance",
     "titre": "What’s the most sustainable way to eat fish? Forget it. There isn’t one | George Monbiot",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/commentisfree/2026/nov/25/sustainable-fishing-conservation-charities-ecosystems-health",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "art-091d93568e",
+    "chapitre_id": "compta-audit",
+    "titre": "Share your most outrageous experience when trying to rent a room in the UK",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2026/nov/25/share-your-most-outrageous-experience-when-trying-to-rent-a-room-in-the-uk",
     "date": "2026-11-25"
   },
   {
@@ -632,22 +664,6 @@
     "date": "2026-11-23"
   },
   {
-    "id": "art-cd078dd643",
-    "chapitre_id": "management-rh",
-    "titre": "CEO of funding agency for UK science and research criticised by union over cuts",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/education/2026/nov/22/prospect-union-leader-uk-funding-agency-science-research-ukri",
-    "date": "2026-11-22"
-  },
-  {
-    "id": "art-d057a4ec01",
-    "chapitre_id": "management-rh",
-    "titre": "Telegraph departures signal concerns over direction under Axel Springer’s ownership",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/media/2026/nov/21/telegraph-departures-direction-axel-springer-ownership",
-    "date": "2026-11-21"
-  },
-  {
     "id": "art-9db7b9b768",
     "chapitre_id": "compta-audit",
     "titre": "CVC claims accounting manipulation in €3bn Advent pastry ingredients deal",
@@ -656,19 +672,19 @@
     "date": "2026-11-21"
   },
   {
-    "id": "art-448352dfcd",
-    "chapitre_id": "compta-audit",
-    "titre": "Nvidia faces US regulator’s probe into its accounting",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/9b28ed72-aac4-4291-9734-bf60b66645ab?syn-25a6b1a6=1",
-    "date": "2026-11-20"
-  },
-  {
     "id": "art-bf9b0897f9",
     "chapitre_id": "rse-gouvernance",
     "titre": "Pensions: unjust and unsustainable?",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/6986a3b5-12ed-4aad-ac61-f86ded3e6fa3?syn-25a6b1a6=1",
+    "date": "2026-11-20"
+  },
+  {
+    "id": "art-448352dfcd",
+    "chapitre_id": "compta-audit",
+    "titre": "Nvidia faces US regulator’s probe into its accounting",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/9b28ed72-aac4-4291-9734-bf60b66645ab?syn-25a6b1a6=1",
     "date": "2026-11-20"
   },
   {
@@ -680,14 +696,6 @@
     "date": "2026-11-19"
   },
   {
-    "id": "art-c36c6bd432",
-    "chapitre_id": "compta-audit",
-    "titre": "AI asked ‘better questions’ than KPMG accountants in pilot audit",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/5168b3e9-75d0-4be0-9ccd-d327d6b16c05?syn-25a6b1a6=1",
-    "date": "2026-11-18"
-  },
-  {
     "id": "art-e566d50826",
     "chapitre_id": "rse-gouvernance",
     "titre": "UK will miss climate targets if it weakens EV sales rules, advisers warn",
@@ -696,12 +704,12 @@
     "date": "2026-11-18"
   },
   {
-    "id": "art-6e9d48136a",
+    "id": "art-c36c6bd432",
     "chapitre_id": "compta-audit",
-    "titre": "Accounting student’s AI cheating sparks South Korean exam furore",
+    "titre": "AI asked ‘better questions’ than KPMG accountants in pilot audit",
     "source": "Financial Times",
-    "url": "https://www.ft.com/content/5cf11f3d-0d22-4eb5-8279-7533e161e4d0?syn-25a6b1a6=1",
-    "date": "2026-11-16"
+    "url": "https://www.ft.com/content/5168b3e9-75d0-4be0-9ccd-d327d6b16c05?syn-25a6b1a6=1",
+    "date": "2026-11-18"
   },
   {
     "id": "art-6b8a3d787c",
@@ -717,6 +725,14 @@
     "titre": "European football body’s plan to go global leaves Fifa on tenterhooks",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/football/2026/nov/16/fifa-waits-european-football-clubs-plan-global",
+    "date": "2026-11-16"
+  },
+  {
+    "id": "art-6e9d48136a",
+    "chapitre_id": "compta-audit",
+    "titre": "Accounting student’s AI cheating sparks South Korean exam furore",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/5cf11f3d-0d22-4eb5-8279-7533e161e4d0?syn-25a6b1a6=1",
     "date": "2026-11-16"
   },
   {
@@ -758,22 +774,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/politics/2026/nov/10/john-crace-kemi-badenoch-tough-love-war-on-benefits",
     "date": "2026-11-10"
-  },
-  {
-    "id": "art-5e88919a5f",
-    "chapitre_id": "rse-gouvernance",
-    "titre": "US and rest of world must follow China’s lead on green energy, says John Kerry",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/environment/2026/nov/10/china-green-energy-john-kerry-cop31",
-    "date": "2026-11-10"
-  },
-  {
-    "id": "art-ba436dfdc0",
-    "chapitre_id": "rse-gouvernance",
-    "titre": "Nvidia’s board needs to do some succession planning – sharpish | Nils Pratley",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/nov/09/nvidia-board-jensen-huang",
-    "date": "2026-11-09"
   },
   {
     "id": "art-42939d3dc9",
