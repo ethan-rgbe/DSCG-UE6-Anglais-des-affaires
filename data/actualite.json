@@ -1,5 +1,85 @@
 [
   {
+    "id": "art-393b80fc6c",
+    "chapitre_id": "finance",
+    "titre": "Palace warning over Andrew bankers' North Korea links",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-a12ce5e4b8",
+    "chapitre_id": "finance",
+    "titre": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-bfe10ec913",
+    "chapitre_id": "finance",
+    "titre": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-834bf74886",
+    "chapitre_id": "finance",
+    "titre": "Bank of England expected to raise interest rates for second month in row",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/13/bank-of-england-expected-to-raise-interest-rates-for-second-month-in-row",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-a3019030be",
+    "chapitre_id": "finance",
+    "titre": "The rise and fall of Uncle Nearest: inside the alleged fraud of the billion-dollar whiskey brand",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/food/2026/dec/13/uncle-nearest-whiskey-alleged-fraud",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-2f687e3438",
+    "chapitre_id": "finance",
+    "titre": "Download with care: fake mobile apps can cost you dear",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-59d0e1edd9",
+    "chapitre_id": "relations-internationales",
+    "titre": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-3d086966e8",
+    "chapitre_id": "relations-internationales",
+    "titre": "Kremlin-backed fintech laundered $10bn using Tether",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-584b9e6e69",
+    "chapitre_id": "production-marketing",
+    "titre": "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "art-49b13284a3",
+    "chapitre_id": "rse-gouvernance",
+    "titre": "‘A way out of the spiral’: green homes in a deprived town in northern England",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/environment/2026/dec/13/green-homes-in-a-deprived-town-in-northern-england-farnworth-bolton",
+    "date": "2026-12-13"
+  },
+  {
     "id": "art-e974d7c5ef",
     "chapitre_id": "finance",
     "titre": "Lego owner set to take over UK theme park giant",
@@ -125,54 +205,6 @@
     "titre": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "art-326b10e9f3",
-    "chapitre_id": "finance",
-    "titre": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "art-dc26d6db46",
-    "chapitre_id": "finance",
-    "titre": "Bessent’s market interventions fade as investors bet against ‘the house’",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "art-2177918362",
-    "chapitre_id": "finance",
-    "titre": "In the rough: small vendors burned by collapse of LIV golf league",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "art-48db8d27b2",
-    "chapitre_id": "finance",
-    "titre": "What are your top investment tips for 2027?",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/bb7b1eab-27f8-4f97-b85d-53c0226f832e?syn-25a6b1a6=1",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "art-2fce2fceb2",
-    "chapitre_id": "finance",
-    "titre": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "art-9a905ef429",
-    "chapitre_id": "finance",
-    "titre": "Burnham promises ‘profound’ change in 10-year plan",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
     "date": "2026-12-11"
   },
   {
@@ -552,14 +584,6 @@
     "date": "2026-12-06"
   },
   {
-    "id": "art-df0cc29d38",
-    "chapitre_id": "relations-internationales",
-    "titre": "Why are Europe’s carmakers scrambling to scale back their operations?",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
-    "date": "2026-12-06"
-  },
-  {
     "id": "art-0123339129",
     "chapitre_id": "si-technologies",
     "titre": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
@@ -573,14 +597,6 @@
     "titre": "People going without heating due to 'diabolical' price of oil",
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "art-cf94bc914c",
-    "chapitre_id": "production-marketing",
-    "titre": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
     "date": "2026-12-06"
   },
   {
@@ -598,14 +614,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
     "date": "2026-12-06"
-  },
-  {
-    "id": "art-13f18c9c52",
-    "chapitre_id": "relations-internationales",
-    "titre": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-    "date": "2026-12-05"
   },
   {
     "id": "art-c24dd9d0be",
@@ -781,14 +789,6 @@
     "titre": "Great Britain’s oldest renewables projects could rake in nearly £9bn next year",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/nov/16/great-britain-renewable-energy-subsidies-wind-solar",
-    "date": "2026-11-16"
-  },
-  {
-    "id": "art-2b570ded2d",
-    "chapitre_id": "rse-gouvernance",
-    "titre": "European football body’s plan to go global leaves Fifa on tenterhooks",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/football/2026/nov/16/fifa-waits-european-football-clubs-plan-global",
     "date": "2026-11-16"
   },
   {
