@@ -1,5 +1,117 @@
 [
   {
+    "id": "art-01cd84fd7f",
+    "chapitre_id": "finance",
+    "titre": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-2073449e41",
+    "chapitre_id": "finance",
+    "titre": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-0d8a13b42e",
+    "chapitre_id": "finance",
+    "titre": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-a44f159fe9",
+    "chapitre_id": "finance",
+    "titre": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-5356a1d59f",
+    "chapitre_id": "finance",
+    "titre": "US tech stocks set to weaken after one-day surge",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-833f44754c",
+    "chapitre_id": "finance",
+    "titre": "Momentum vs volatility vs fundamentals",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-da7edd1271",
+    "chapitre_id": "production-marketing",
+    "titre": "Flood of console sales for GTA 6 drives up UK retail activity",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-03c63dd3fb",
+    "chapitre_id": "production-marketing",
+    "titre": "We have never seen this many cyber-attacks. This is why they're happening",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-808f45b522",
+    "chapitre_id": "production-marketing",
+    "titre": "Amazon versus Walmart – the race for faster delivery",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-9e98e21252",
+    "chapitre_id": "production-marketing",
+    "titre": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-774d274ed4",
+    "chapitre_id": "production-marketing",
+    "titre": "UK car production slumps to lowest November level since 1952",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-910c3f7d11",
+    "chapitre_id": "production-marketing",
+    "titre": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-e1831b191a",
+    "chapitre_id": "si-technologies",
+    "titre": "How hype culture came for the humble hairbrush",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "art-e7420d45a1",
+    "chapitre_id": "management-rh",
+    "titre": "Kering boss de Meo turns on Gucci staff in blistering town hall",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/a76046bd-fc1e-48d1-8959-b754f6ae3f48?syn-25a6b1a6=1",
+    "date": "2026-12-18"
+  },
+  {
     "id": "art-c24ed0221e",
     "chapitre_id": "relations-internationales",
     "titre": "How Trump's tariffs are reshaping Irish whiskey sales",
@@ -16,9 +128,17 @@
     "date": "2026-12-17"
   },
   {
+    "id": "art-16dc571224",
+    "chapitre_id": "relations-internationales",
+    "titre": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-17"
+  },
+  {
     "id": "art-7ac7150739",
     "chapitre_id": "finance",
-    "titre": "Interest rates held at 4% in knife-edge vote but February rise 'possible'",
+    "titre": "Interest rates held at 4% in knife-edge vote but February rise possible",
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-17"
@@ -80,6 +200,14 @@
     "date": "2026-12-17"
   },
   {
+    "id": "art-4010a9edc5",
+    "chapitre_id": "finance",
+    "titre": "Bank of England leaves interest rates on hold at 4%",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+    "date": "2026-12-17"
+  },
+  {
     "id": "art-175fcf022c",
     "chapitre_id": "production-marketing",
     "titre": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -88,11 +216,35 @@
     "date": "2026-12-17"
   },
   {
+    "id": "art-14b12ad40f",
+    "chapitre_id": "production-marketing",
+    "titre": "Christmas joy for Poundland workers after jobs are saved",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "art-720cd3d0ff",
+    "chapitre_id": "production-marketing",
+    "titre": "Staff and customers relieved budget retailer Poundland saved",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-17"
+  },
+  {
     "id": "art-79b4c1af71",
     "chapitre_id": "si-technologies",
     "titre": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "art-2648cfe1f5",
+    "chapitre_id": "si-technologies",
+    "titre": "A company has been hacked and my data has been stolen - what should I do?",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-17"
   },
   {
@@ -133,62 +285,6 @@
     "titre": "Burnham’s 10-year plan must reverse Britain’s betrayal of its young – or it’s worthless | Aditya Chakrabortty",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/commentisfree/2026/dec/16/burnhams-10-year-plan-must-reverse-britains-betrayal-of-its-young-or-its-worthless",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-cd62463176",
-    "chapitre_id": "finance",
-    "titre": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-40bdd26225",
-    "chapitre_id": "finance",
-    "titre": "What is happening to UK prices?",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-eb887cb657",
-    "chapitre_id": "finance",
-    "titre": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-307cb2c7b7",
-    "chapitre_id": "finance",
-    "titre": "Is Christmas more expensive this year?",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-462b49e15e",
-    "chapitre_id": "finance",
-    "titre": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-582abeb584",
-    "chapitre_id": "finance",
-    "titre": "Have you protected your passwords? What to do if you’re caught in a data hack",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/16/what-to-do-if-your-data-is-caught-in-a-hack",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-613014f169",
-    "chapitre_id": "finance",
-    "titre": "If Andy Burnham is so smart, why is he parroting talking points from the fossil fuel lobby?  | George Monbiot",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/16/andy-burnham-net-zero-fossil-fuel-lobby",
     "date": "2026-12-16"
   },
   {
@@ -250,7 +346,7 @@
   {
     "id": "art-46bea58caf",
     "chapitre_id": "si-technologies",
-    "titre": "They were laid off in the AI boom. But they’re still betting on tech",
+    "titre": "Tech is booming. Its laid-off workers are scrambling",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
     "date": "2026-12-16"
@@ -285,30 +381,6 @@
     "titre": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "art-8d45148da5",
-    "chapitre_id": "production-marketing",
-    "titre": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "art-04df59c304",
-    "chapitre_id": "production-marketing",
-    "titre": "Trump’s side hustles turn G20 into deal-making bazaar focused on US interests",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "art-f67929f94c",
-    "chapitre_id": "production-marketing",
-    "titre": "It’s tweakmas: wealthy shoppers head for Botox in Harrods while Christmas shopping",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
     "date": "2026-12-15"
   },
   {
@@ -360,14 +432,6 @@
     "date": "2026-12-14"
   },
   {
-    "id": "art-1ca525910a",
-    "chapitre_id": "production-marketing",
-    "titre": "Woman wins a shop rent-free for a year",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-14"
-  },
-  {
     "id": "art-8b234aed04",
     "chapitre_id": "si-technologies",
     "titre": "Anthropic boss says 'we don't know how' AI models work",
@@ -397,14 +461,6 @@
     "titre": "Kremlin-backed fintech laundered $10bn using Tether",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-    "date": "2026-12-13"
-  },
-  {
-    "id": "art-584b9e6e69",
-    "chapitre_id": "production-marketing",
-    "titre": "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
     "date": "2026-12-13"
   },
   {
@@ -440,22 +496,6 @@
     "date": "2026-12-12"
   },
   {
-    "id": "art-87c7978c78",
-    "chapitre_id": "production-marketing",
-    "titre": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-    "date": "2026-12-12"
-  },
-  {
-    "id": "art-afaa9ab3d5",
-    "chapitre_id": "production-marketing",
-    "titre": "US consumers stockpile goods and cancel flights in response to tech mayhem",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
-    "date": "2026-12-12"
-  },
-  {
     "id": "art-e8e0c96d4e",
     "chapitre_id": "si-technologies",
     "titre": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -477,14 +517,6 @@
     "titre": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "art-c10f545a6a",
-    "chapitre_id": "production-marketing",
-    "titre": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-11"
   },
   {
@@ -512,14 +544,6 @@
     "date": "2026-12-11"
   },
   {
-    "id": "art-488e04c8a4",
-    "chapitre_id": "si-technologies",
-    "titre": "AI risks need checking before tech is deployed, not after | Letters",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after",
-    "date": "2026-12-11"
-  },
-  {
     "id": "art-3e87b3c002",
     "chapitre_id": "management-rh",
     "titre": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
@@ -544,22 +568,6 @@
     "date": "2026-12-11"
   },
   {
-    "id": "art-3bdebd05fc",
-    "chapitre_id": "relations-internationales",
-    "titre": "More teetotallers, more trade wars - the woes facing California's wine industry",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-10"
-  },
-  {
-    "id": "art-45bc32881a",
-    "chapitre_id": "si-technologies",
-    "titre": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-    "date": "2026-12-10"
-  },
-  {
     "id": "art-5ac72f1a95",
     "chapitre_id": "rse-gouvernance",
     "titre": "Farmers’ incomes and the protection of nature | Letters",
@@ -574,14 +582,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/food/2026/dec/10/the-mackerel-mystery-tinned-fish-is-hugely-popular-but-what-are-you-actually-eating",
     "date": "2026-12-10"
-  },
-  {
-    "id": "art-3b76123bbb",
-    "chapitre_id": "rse-gouvernance",
-    "titre": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
-    "date": "2026-12-09"
   },
   {
     "id": "art-c019b26540",
@@ -608,20 +608,20 @@
     "date": "2026-12-09"
   },
   {
+    "id": "art-3b76123bbb",
+    "chapitre_id": "rse-gouvernance",
+    "titre": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+    "date": "2026-12-09"
+  },
+  {
     "id": "art-9aa1a15d14",
     "chapitre_id": "compta-audit",
     "titre": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
     "date": "2026-12-09"
-  },
-  {
-    "id": "art-941400f29f",
-    "chapitre_id": "rse-gouvernance",
-    "titre": "Grid operator issues power supply alert in Great Britain for second day in a row",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
-    "date": "2026-12-08"
   },
   {
     "id": "art-fafa95f103",
@@ -632,20 +632,12 @@
     "date": "2026-12-08"
   },
   {
-    "id": "art-80afde7e86",
+    "id": "art-941400f29f",
     "chapitre_id": "rse-gouvernance",
-    "titre": "Gloom deepens in German car industry as orders slump",
+    "titre": "Grid operator issues power supply alert in Great Britain for second day in a row",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
-    "date": "2026-12-07"
-  },
-  {
-    "id": "art-1369886550",
-    "chapitre_id": "rse-gouvernance",
-    "titre": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain",
-    "date": "2026-12-07"
+    "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
+    "date": "2026-12-08"
   },
   {
     "id": "art-b910ff7777",
@@ -664,12 +656,20 @@
     "date": "2026-12-07"
   },
   {
-    "id": "art-65791ad1f4",
+    "id": "art-80afde7e86",
     "chapitre_id": "rse-gouvernance",
-    "titre": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
+    "titre": "Gloom deepens in German car industry as orders slump",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
-    "date": "2026-12-06"
+    "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "art-1369886550",
+    "chapitre_id": "rse-gouvernance",
+    "titre": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain",
+    "date": "2026-12-07"
   },
   {
     "id": "art-56da33856e",
@@ -680,12 +680,12 @@
     "date": "2026-12-06"
   },
   {
-    "id": "art-4ab3f02ab5",
+    "id": "art-65791ad1f4",
     "chapitre_id": "rse-gouvernance",
-    "titre": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+    "titre": "Bedfordshire datacentre plan faces legal challenge over carbon emissions",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
-    "date": "2026-12-05"
+    "url": "https://www.theguardian.com/uk-news/2026/dec/06/bedfordshire-datacentre-legal-challenge-co2-use",
+    "date": "2026-12-06"
   },
   {
     "id": "art-91f04fa96d",
@@ -693,6 +693,14 @@
     "titre": "FT journalists escalate row over order to return to office four days a week",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "art-4ab3f02ab5",
+    "chapitre_id": "rse-gouvernance",
+    "titre": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
     "date": "2026-12-05"
   },
   {
@@ -709,14 +717,6 @@
     "titre": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
-    "date": "2026-12-03"
-  },
-  {
-    "id": "art-43fec5ea23",
-    "chapitre_id": "management-rh",
-    "titre": "Electricity grid operator boss resigns as government backs fresh leadership",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-03"
   },
   {
