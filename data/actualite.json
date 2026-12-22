@@ -1,5 +1,133 @@
 [
   {
+    "id": "art-77233cae92",
+    "chapitre_id": "finance",
+    "titre": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-8fd32df75c",
+    "chapitre_id": "finance",
+    "titre": "UK living standards stagnated in last quarter as growth downgraded – business live",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-ad9e2d65b0",
+    "chapitre_id": "finance",
+    "titre": "Waterstones owner said to be weighing up £1.5bn bid for Vue cinema chain",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/22/elliott-advisors-hedge-fund-investment-vue-cinema",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-6eeca42a92",
+    "chapitre_id": "finance",
+    "titre": "Gold poised for worst year since 2013 and first annual fall in four years",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-f16c748b05",
+    "chapitre_id": "finance",
+    "titre": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-229bb195e9",
+    "chapitre_id": "finance",
+    "titre": "Euro set for biggest yearly drop in more than a decade",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-8cc9b0aeb6",
+    "chapitre_id": "finance",
+    "titre": "European bank stocks set for worst year since 2022",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-2755cdf956",
+    "chapitre_id": "si-technologies",
+    "titre": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-f75d721b8f",
+    "chapitre_id": "si-technologies",
+    "titre": "What is Yotpo? The third-party company in so many cyber-attack email notices",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-ae934ddb90",
+    "chapitre_id": "production-marketing",
+    "titre": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-e003171083",
+    "chapitre_id": "production-marketing",
+    "titre": "The age of the luxury superfake",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-1ee2b4c97a",
+    "chapitre_id": "relations-internationales",
+    "titre": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-06e00c6338",
+    "chapitre_id": "relations-internationales",
+    "titre": "Chip stocks fall on US export curbs",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-70ec1acc18",
+    "chapitre_id": "relations-internationales",
+    "titre": "What US chip export controls will mean for Nvidia and the world",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-dfec35369b",
+    "chapitre_id": "management-rh",
+    "titre": "'They could end up being your boss': The risks and rewards of workplace romances",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-557586bcf5",
+    "chapitre_id": "management-rh",
+    "titre": "Gucci staff vent anger over Demna’s Los Angeles move",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
     "id": "art-1951d39eb6",
     "chapitre_id": "finance",
     "titre": "Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live",
@@ -32,6 +160,30 @@
     "date": "2026-12-21"
   },
   {
+    "id": "art-afd19d304f",
+    "chapitre_id": "finance",
+    "titre": "Manchester City owners received £120m in taxpayer-funded property loans",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "art-2f68478a3e",
+    "chapitre_id": "finance",
+    "titre": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "art-49b302d602",
+    "chapitre_id": "finance",
+    "titre": "Power cuts and rocketing prices: Iranians reel from energy and inflation crises",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
+    "date": "2026-12-21"
+  },
+  {
     "id": "art-1d5a3701ea",
     "chapitre_id": "si-technologies",
     "titre": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -48,11 +200,35 @@
     "date": "2026-12-21"
   },
   {
+    "id": "art-424ce04dec",
+    "chapitre_id": "si-technologies",
+    "titre": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "art-0212fc8afd",
+    "chapitre_id": "si-technologies",
+    "titre": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+    "date": "2026-12-21"
+  },
+  {
     "id": "art-8ca2d782b4",
     "chapitre_id": "production-marketing",
     "titre": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "art-86337b8b5e",
+    "chapitre_id": "production-marketing",
+    "titre": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
     "date": "2026-12-21"
   },
   {
@@ -64,35 +240,19 @@
     "date": "2026-12-21"
   },
   {
+    "id": "art-06bfe3792b",
+    "chapitre_id": "relations-internationales",
+    "titre": "EU and UK agree to suspend tariffs on each other’s EV exports",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+    "date": "2026-12-21"
+  },
+  {
     "id": "art-ce257c7cc9",
     "chapitre_id": "finance",
     "titre": "The food banks relieving Christmas anxiety",
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "art-f19e92938c",
-    "chapitre_id": "finance",
-    "titre": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "art-32884a503a",
-    "chapitre_id": "finance",
-    "titre": "Sovereign wealth funds review UK property investments ahead of new tax",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "art-a6ea35dd71",
-    "chapitre_id": "finance",
-    "titre": "Who is the Blackburn property tycoon behind Poundland’s rescue?",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/20/blackburn-property-tycoon-poundland-salim-patel-adhan-group",
     "date": "2026-12-20"
   },
   {
@@ -118,30 +278,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
     "date": "2026-12-20"
-  },
-  {
-    "id": "art-13d54a5c76",
-    "chapitre_id": "finance",
-    "titre": "Be a Buffett of ideas",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
-    "date": "2026-12-19"
-  },
-  {
-    "id": "art-892a3447ec",
-    "chapitre_id": "finance",
-    "titre": "Macquarie hands KCom to lenders after £500mn writedown",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
-    "date": "2026-12-19"
-  },
-  {
-    "id": "art-ed397f3fe5",
-    "chapitre_id": "finance",
-    "titre": "Germany’s Diehl family enters race for TK Elevator business",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
-    "date": "2026-12-19"
   },
   {
     "id": "art-0a5d666f9e",
@@ -182,38 +318,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
     "date": "2026-12-19"
-  },
-  {
-    "id": "art-01cd84fd7f",
-    "chapitre_id": "finance",
-    "titre": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "art-2073449e41",
-    "chapitre_id": "finance",
-    "titre": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "art-0d8a13b42e",
-    "chapitre_id": "finance",
-    "titre": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "art-a44f159fe9",
-    "chapitre_id": "finance",
-    "titre": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
-    "date": "2026-12-18"
   },
   {
     "id": "art-e1831b191a",
@@ -277,30 +381,6 @@
     "titre": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "art-5b06d002ef",
-    "chapitre_id": "production-marketing",
-    "titre": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "art-200cb942b1",
-    "chapitre_id": "production-marketing",
-    "titre": "Vinted investigates fraudulent ad that directed app users to scam website",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "art-84e2da70fc",
-    "chapitre_id": "production-marketing",
-    "titre": "Tell us: have you seen pay irregularities in the UK agency worker sector?",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/dec/18/tell-us-have-you-seen-pay-irregularities-in-the-uk-agency-worker-sector",
     "date": "2026-12-18"
   },
   {
@@ -464,22 +544,6 @@
     "date": "2026-12-16"
   },
   {
-    "id": "art-2f23f30841",
-    "chapitre_id": "si-technologies",
-    "titre": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "art-a0a9293c3d",
-    "chapitre_id": "si-technologies",
-    "titre": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals",
-    "date": "2026-12-15"
-  },
-  {
     "id": "art-4c2b99d839",
     "chapitre_id": "relations-internationales",
     "titre": "US signs trade deals with Vietnam and India at G20",
@@ -504,22 +568,6 @@
     "date": "2026-12-15"
   },
   {
-    "id": "art-8b234aed04",
-    "chapitre_id": "si-technologies",
-    "titre": "Anthropic boss says 'we don't know how' AI models work",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-14"
-  },
-  {
-    "id": "art-3208c177b4",
-    "chapitre_id": "si-technologies",
-    "titre": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
-    "date": "2026-12-14"
-  },
-  {
     "id": "art-99e5413450",
     "chapitre_id": "relations-internationales",
     "titre": "Trade wars, real wars and the economics of the G20",
@@ -528,44 +576,12 @@
     "date": "2026-12-14"
   },
   {
-    "id": "art-027e294131",
-    "chapitre_id": "relations-internationales",
-    "titre": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
-    "date": "2026-12-14"
-  },
-  {
-    "id": "art-59d0e1edd9",
-    "chapitre_id": "relations-internationales",
-    "titre": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-    "date": "2026-12-13"
-  },
-  {
-    "id": "art-3d086966e8",
-    "chapitre_id": "relations-internationales",
-    "titre": "Kremlin-backed fintech laundered $10bn using Tether",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-    "date": "2026-12-13"
-  },
-  {
     "id": "art-49b13284a3",
     "chapitre_id": "rse-gouvernance",
     "titre": "‘A way out of the spiral’: green homes in a deprived town in northern England",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/environment/2026/dec/13/green-homes-in-a-deprived-town-in-northern-england-farnworth-bolton",
     "date": "2026-12-13"
-  },
-  {
-    "id": "art-fceb573fb5",
-    "chapitre_id": "relations-internationales",
-    "titre": "Modi hails ‘new momentum’ in Canada-India relations at Toronto rally",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/world/2026/dec/12/narendra-modi-praises-new-momentum-in-india-canada-ties-during-stadium-speech-to-thousands",
-    "date": "2026-12-12"
   },
   {
     "id": "art-3e87b3c002",
@@ -662,22 +678,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain",
     "date": "2026-12-08"
-  },
-  {
-    "id": "art-b910ff7777",
-    "chapitre_id": "management-rh",
-    "titre": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/07/biggest-uk-employers-jobs-market-slowdown-concerns-economy",
-    "date": "2026-12-07"
-  },
-  {
-    "id": "art-d1f0f31e2c",
-    "chapitre_id": "management-rh",
-    "titre": "Accenture fires Americas chief over relationship with employee",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1",
-    "date": "2026-12-07"
   },
   {
     "id": "art-80afde7e86",
