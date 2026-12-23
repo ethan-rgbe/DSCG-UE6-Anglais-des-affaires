@@ -1,5 +1,85 @@
 [
   {
+    "id": "art-bccd499098",
+    "chapitre_id": "finance",
+    "titre": "Why TV prices are beating inflation",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-576c49b70c",
+    "chapitre_id": "finance",
+    "titre": "Cost of living squeeze hitting foodbank donations",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-4a4e821119",
+    "chapitre_id": "finance",
+    "titre": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-858f24eb9b",
+    "chapitre_id": "finance",
+    "titre": "Pension provider Fidelity says customer data stolen in cyber-attack",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-1a99272cb7",
+    "chapitre_id": "finance",
+    "titre": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-d57d732c29",
+    "chapitre_id": "finance",
+    "titre": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-cd6292b198",
+    "chapitre_id": "finance",
+    "titre": "The stock market winners and losers of 2026",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-e0dd490a9c",
+    "chapitre_id": "production-marketing",
+    "titre": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-7ae56111b5",
+    "chapitre_id": "management-rh",
+    "titre": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-8abe7de080",
+    "chapitre_id": "compta-audit",
+    "titre": "PwC international executives rush to limit damage from Japan accounting fraud",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
+    "date": "2026-12-23"
+  },
+  {
     "id": "art-77233cae92",
     "chapitre_id": "finance",
     "titre": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
@@ -72,6 +152,46 @@
     "date": "2026-12-22"
   },
   {
+    "id": "art-c8e6d13d92",
+    "chapitre_id": "si-technologies",
+    "titre": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-7634c33098",
+    "chapitre_id": "si-technologies",
+    "titre": "'Your data has been leaked.’ Again? It may as well be plastered on the side of buses at this point | Imogen West-Knights",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/data-leaked-cybersecurity-technology",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-be82086b4e",
+    "chapitre_id": "si-technologies",
+    "titre": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-f6b4cd6634",
+    "chapitre_id": "si-technologies",
+    "titre": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-f2e7343c4e",
+    "chapitre_id": "si-technologies",
+    "titre": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
     "id": "art-ae934ddb90",
     "chapitre_id": "production-marketing",
     "titre": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
@@ -88,9 +208,17 @@
     "date": "2026-12-22"
   },
   {
+    "id": "art-622ff83ba6",
+    "chapitre_id": "production-marketing",
+    "titre": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+    "date": "2026-12-22"
+  },
+  {
     "id": "art-1ee2b4c97a",
     "chapitre_id": "relations-internationales",
-    "titre": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "titre": "China and EU criticise US move to restrict AI chip exports",
     "source": "BBC Business",
     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-22"
@@ -112,6 +240,22 @@
     "date": "2026-12-22"
   },
   {
+    "id": "art-ba946c9858",
+    "chapitre_id": "relations-internationales",
+    "titre": "US bans Chinese cars for 15 years despite global shift to electric vehicles",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-a9562e3ead",
+    "chapitre_id": "relations-internationales",
+    "titre": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+    "date": "2026-12-22"
+  },
+  {
     "id": "art-dfec35369b",
     "chapitre_id": "management-rh",
     "titre": "'They could end up being your boss': The risks and rewards of workplace romances",
@@ -128,59 +272,35 @@
     "date": "2026-12-22"
   },
   {
+    "id": "art-81c8669728",
+    "chapitre_id": "management-rh",
+    "titre": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-4aaf291725",
+    "chapitre_id": "compta-audit",
+    "titre": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-69c79fb68e",
+    "chapitre_id": "compta-audit",
+    "titre": "UK grid operator says it may need more cash as balancing costs rise",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/environment/2026/dec/22/uk-grid-operator-says-it-may-need-more-cash-as-balancing-costs-rise",
+    "date": "2026-12-22"
+  },
+  {
     "id": "art-1951d39eb6",
     "chapitre_id": "finance",
     "titre": "Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "art-594fabae36",
-    "chapitre_id": "finance",
-    "titre": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "art-77eb41a0a9",
-    "chapitre_id": "finance",
-    "titre": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "art-dee85004bd",
-    "chapitre_id": "finance",
-    "titre": "Bank cyber-attacks: how to pick a second account so you can get cash",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "art-afd19d304f",
-    "chapitre_id": "finance",
-    "titre": "Manchester City owners received £120m in taxpayer-funded property loans",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "art-2f68478a3e",
-    "chapitre_id": "finance",
-    "titre": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "art-49b302d602",
-    "chapitre_id": "finance",
-    "titre": "Power cuts and rocketing prices: Iranians reel from energy and inflation crises",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
     "date": "2026-12-21"
   },
   {
@@ -246,14 +366,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
     "date": "2026-12-21"
-  },
-  {
-    "id": "art-ce257c7cc9",
-    "chapitre_id": "finance",
-    "titre": "The food banks relieving Christmas anxiety",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-20"
   },
   {
     "id": "art-d5361e4f9f",
@@ -368,22 +480,6 @@
     "date": "2026-12-18"
   },
   {
-    "id": "art-774d274ed4",
-    "chapitre_id": "production-marketing",
-    "titre": "UK car production slumps to lowest November level since 1952",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "art-910c3f7d11",
-    "chapitre_id": "production-marketing",
-    "titre": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
-    "date": "2026-12-18"
-  },
-  {
     "id": "art-9300250b84",
     "chapitre_id": "relations-internationales",
     "titre": "Gas bills to rise by £237 a year from January",
@@ -422,22 +518,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
     "date": "2026-12-18"
-  },
-  {
-    "id": "art-79b4c1af71",
-    "chapitre_id": "si-technologies",
-    "titre": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-17"
-  },
-  {
-    "id": "art-2648cfe1f5",
-    "chapitre_id": "si-technologies",
-    "titre": "A company has been hacked and my data has been stolen - what should I do?",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-17"
   },
   {
     "id": "art-c24ed0221e",
@@ -480,30 +560,6 @@
     "date": "2026-12-17"
   },
   {
-    "id": "art-c27cc511ef",
-    "chapitre_id": "si-technologies",
-    "titre": "The Range, Homebase and Wilko hit by ‘cybersecurity incident’",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/16/the-range-homebase-and-wilko-hit-by-cybersecurity-incident",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-a3838441ba",
-    "chapitre_id": "si-technologies",
-    "titre": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "art-46bea58caf",
-    "chapitre_id": "si-technologies",
-    "titre": "Tech is booming. Its laid-off workers are scrambling",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-    "date": "2026-12-16"
-  },
-  {
     "id": "art-bd28d21d32",
     "chapitre_id": "relations-internationales",
     "titre": "Tesco plans grocery deliveries by drone",
@@ -544,14 +600,6 @@
     "date": "2026-12-16"
   },
   {
-    "id": "art-4c2b99d839",
-    "chapitre_id": "relations-internationales",
-    "titre": "US signs trade deals with Vietnam and India at G20",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-15"
-  },
-  {
     "id": "art-006d745e26",
     "chapitre_id": "management-rh",
     "titre": "Billionaire Warren Buffett leaves millions for longtime employees",
@@ -566,14 +614,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
     "date": "2026-12-15"
-  },
-  {
-    "id": "art-99e5413450",
-    "chapitre_id": "relations-internationales",
-    "titre": "Trade wars, real wars and the economics of the G20",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-14"
   },
   {
     "id": "art-49b13284a3",
@@ -640,14 +680,6 @@
     "date": "2026-12-09"
   },
   {
-    "id": "art-b5d66989a0",
-    "chapitre_id": "management-rh",
-    "titre": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-09"
-  },
-  {
     "id": "art-3b76123bbb",
     "chapitre_id": "rse-gouvernance",
     "titre": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
@@ -662,14 +694,6 @@
     "source": "Financial Times",
     "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
     "date": "2026-12-09"
-  },
-  {
-    "id": "art-fafa95f103",
-    "chapitre_id": "management-rh",
-    "titre": "Audi clashes with unions over plans to cut 12,500 jobs to compete with rivals",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/08/audi-unions-carmaker-job-cuts-china-rivals",
-    "date": "2026-12-08"
   },
   {
     "id": "art-941400f29f",
@@ -814,29 +838,5 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/politics/2026/nov/08/uk-zombie-brexit-border-inspection-posts-check-goods",
     "date": "2026-11-08"
-  },
-  {
-    "id": "art-9b660e92a9",
-    "chapitre_id": "compta-audit",
-    "titre": "Ministers explore how to stop regional leaders misusing planned new spending powers",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/politics/2026/oct/04/ministers-regional-leaders-spending-powers-devolution",
-    "date": "2026-10-04"
-  },
-  {
-    "id": "art-ab13f76ddd",
-    "chapitre_id": "compta-audit",
-    "titre": "Retailers are making returns harder. A carpet seller taught me why that’s a mistake | Gene Marks",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/oct/04/retailers-returns-small-business",
-    "date": "2026-10-04"
-  },
-  {
-    "id": "art-8c12ce6064",
-    "chapitre_id": "compta-audit",
-    "titre": "Help-to-buy scheme delivered ‘very high value for money’, review finds",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/sep/15/help-to-buy-scheme-delivered-very-high-value-for-money-review-finds",
-    "date": "2026-09-15"
   }
 ]
