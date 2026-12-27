@@ -1,5 +1,45 @@
 [
   {
+    "id": "art-4bbe84d575",
+    "chapitre_id": "finance",
+    "titre": "The woman who went from bankruptcy to helping others with money woes",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "art-c6c5400cf5",
+    "chapitre_id": "finance",
+    "titre": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "art-169b765b76",
+    "chapitre_id": "finance",
+    "titre": "Gazans repay loans for destroyed homes",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "art-e1e5087d1b",
+    "chapitre_id": "production-marketing",
+    "titre": "Forget humanoids for routine factory work, says Japanese robotics boss",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "art-8a637c5005",
+    "chapitre_id": "management-rh",
+    "titre": "‘These jobs can’t be done by AI’: UK construction in crisis as sector hit by ageing workforce",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/27/uk-construction-shortage-ageing-workforce",
+    "date": "2026-12-27"
+  },
+  {
     "id": "art-052a2f3363",
     "chapitre_id": "finance",
     "titre": "From AI crash to El Niño: five threats to the global economy in 2027",
@@ -32,11 +72,51 @@
     "date": "2026-12-26"
   },
   {
+    "id": "art-0c258764dd",
+    "chapitre_id": "si-technologies",
+    "titre": "Boxing Day sales footfall down 11% year on year",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "art-496dd7e422",
+    "chapitre_id": "si-technologies",
+    "titre": "If AI is so good, why is no one using it? | Eduardo Porter",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "art-092e970d13",
+    "chapitre_id": "si-technologies",
+    "titre": "The year the big tech backlash got real",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+    "date": "2026-12-26"
+  },
+  {
     "id": "art-6c7c9d7698",
     "chapitre_id": "production-marketing",
     "titre": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "art-a45268f062",
+    "chapitre_id": "production-marketing",
+    "titre": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "art-fa43945cfa",
+    "chapitre_id": "management-rh",
+    "titre": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
     "date": "2026-12-26"
   },
   {
@@ -64,19 +144,19 @@
     "date": "2026-12-25"
   },
   {
-    "id": "art-d42a1d292f",
-    "chapitre_id": "management-rh",
-    "titre": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-    "date": "2026-12-25"
-  },
-  {
     "id": "art-c0ba6f158a",
     "chapitre_id": "si-technologies",
     "titre": "Amazon opens door to AI shopping assistants despite ad revenue threat",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "art-d42a1d292f",
+    "chapitre_id": "management-rh",
+    "titre": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
     "date": "2026-12-25"
   },
   {
@@ -144,38 +224,6 @@
     "date": "2026-12-24"
   },
   {
-    "id": "art-0f90ddafc5",
-    "chapitre_id": "finance",
-    "titre": "Tokyo’s dying nightlife",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
-    "date": "2026-12-24"
-  },
-  {
-    "id": "art-0906188ab5",
-    "chapitre_id": "finance",
-    "titre": "Demand for cash jumps in Canada after cyber-attack warning",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-24"
-  },
-  {
-    "id": "art-2e34a01de7",
-    "chapitre_id": "finance",
-    "titre": "Council seeks to reassure people over bank details request",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-24"
-  },
-  {
-    "id": "art-e5395af65b",
-    "chapitre_id": "relations-internationales",
-    "titre": "Trump set to impose export controls on AI chips to China",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-    "date": "2026-12-24"
-  },
-  {
     "id": "art-b860e2d42f",
     "chapitre_id": "production-marketing",
     "titre": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
@@ -200,6 +248,14 @@
     "date": "2026-12-24"
   },
   {
+    "id": "art-e5395af65b",
+    "chapitre_id": "relations-internationales",
+    "titre": "Trump set to impose export controls on AI chips to China",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+    "date": "2026-12-24"
+  },
+  {
     "id": "art-4d8aba9154",
     "chapitre_id": "rse-gouvernance",
     "titre": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
@@ -208,27 +264,11 @@
     "date": "2026-12-24"
   },
   {
-    "id": "art-7ae56111b5",
-    "chapitre_id": "management-rh",
-    "titre": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
-    "date": "2026-12-23"
-  },
-  {
     "id": "art-86f6fc738b",
     "chapitre_id": "si-technologies",
     "titre": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-    "date": "2026-12-23"
-  },
-  {
-    "id": "art-5e3d774228",
-    "chapitre_id": "relations-internationales",
-    "titre": "US and China agree to extend trade truce for another six months",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
     "date": "2026-12-23"
   },
   {
@@ -240,36 +280,28 @@
     "date": "2026-12-23"
   },
   {
+    "id": "art-7ae56111b5",
+    "chapitre_id": "management-rh",
+    "titre": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-5e3d774228",
+    "chapitre_id": "relations-internationales",
+    "titre": "US and China agree to extend trade truce for another six months",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+    "date": "2026-12-23"
+  },
+  {
     "id": "art-8abe7de080",
     "chapitre_id": "compta-audit",
     "titre": "PwC international executives rush to limit damage from Japan accounting fraud",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
     "date": "2026-12-23"
-  },
-  {
-    "id": "art-dfec35369b",
-    "chapitre_id": "management-rh",
-    "titre": "'They could end up being your boss': The risks and rewards of workplace romances",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "art-557586bcf5",
-    "chapitre_id": "management-rh",
-    "titre": "Gucci staff vent anger over Demna’s Los Angeles move",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e?syn-25a6b1a6=1",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "art-81c8669728",
-    "chapitre_id": "management-rh",
-    "titre": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
-    "date": "2026-12-22"
   },
   {
     "id": "art-2755cdf956",
@@ -328,6 +360,54 @@
     "date": "2026-12-22"
   },
   {
+    "id": "art-ae934ddb90",
+    "chapitre_id": "production-marketing",
+    "titre": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-e003171083",
+    "chapitre_id": "production-marketing",
+    "titre": "The age of the luxury superfake",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-622ff83ba6",
+    "chapitre_id": "production-marketing",
+    "titre": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-dfec35369b",
+    "chapitre_id": "management-rh",
+    "titre": "'They could end up being your boss': The risks and rewards of workplace romances",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-557586bcf5",
+    "chapitre_id": "management-rh",
+    "titre": "Gucci staff vent anger over Demna’s Los Angeles move",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/ffb5afb3-c4b5-4b2f-9b0a-76632dc89c6e?syn-25a6b1a6=1",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-81c8669728",
+    "chapitre_id": "management-rh",
+    "titre": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+    "date": "2026-12-22"
+  },
+  {
     "id": "art-1ee2b4c97a",
     "chapitre_id": "relations-internationales",
     "titre": "China and EU criticise US move to restrict AI chip exports",
@@ -368,30 +448,6 @@
     "date": "2026-12-22"
   },
   {
-    "id": "art-ae934ddb90",
-    "chapitre_id": "production-marketing",
-    "titre": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "art-e003171083",
-    "chapitre_id": "production-marketing",
-    "titre": "The age of the luxury superfake",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/875f9e9e-29fd-4c92-921d-8ea18ccd655f?syn-25a6b1a6=1",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "art-622ff83ba6",
-    "chapitre_id": "production-marketing",
-    "titre": "Christmas squishy gift warning after 1.3m toys barred in UK over health risks",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/lifeandstyle/2026/dec/22/christmas-squishy-gift-warning-toys-health-risks-uk",
-    "date": "2026-12-22"
-  },
-  {
     "id": "art-4aaf291725",
     "chapitre_id": "compta-audit",
     "titre": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
@@ -424,19 +480,19 @@
     "date": "2026-12-21"
   },
   {
-    "id": "art-424ce04dec",
-    "chapitre_id": "si-technologies",
-    "titre": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "id": "art-8ca2d782b4",
+    "chapitre_id": "production-marketing",
+    "titre": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
     "date": "2026-12-21"
   },
   {
-    "id": "art-0212fc8afd",
-    "chapitre_id": "si-technologies",
-    "titre": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+    "id": "art-86337b8b5e",
+    "chapitre_id": "production-marketing",
+    "titre": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
     "date": "2026-12-21"
   },
   {
@@ -456,30 +512,6 @@
     "date": "2026-12-21"
   },
   {
-    "id": "art-8ca2d782b4",
-    "chapitre_id": "production-marketing",
-    "titre": "Tobacco firm Imperial Brands receives fresh £29bn bid from US and Japanese rivals",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/21/tobacco-group-imperial-brands-bid-ftse-100-altria-japan-tobacco",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "art-86337b8b5e",
-    "chapitre_id": "production-marketing",
-    "titre": "Imperial Brands can afford to tell bidders to cough up a proper price or go away | Nils Pratley",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
-    "date": "2026-12-21"
-  },
-  {
-    "id": "art-d5361e4f9f",
-    "chapitre_id": "si-technologies",
-    "titre": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
-    "date": "2026-12-20"
-  },
-  {
     "id": "art-0472c5380c",
     "chapitre_id": "production-marketing",
     "titre": "How long can organisations keep your data, and should you be concerned?",
@@ -496,14 +528,6 @@
     "date": "2026-12-20"
   },
   {
-    "id": "art-a0625ec4e4",
-    "chapitre_id": "relations-internationales",
-    "titre": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
-    "date": "2026-12-19"
-  },
-  {
     "id": "art-0160379874",
     "chapitre_id": "production-marketing",
     "titre": "Late Christmas shopping surge 'essential' says retail association",
@@ -512,19 +536,11 @@
     "date": "2026-12-19"
   },
   {
-    "id": "art-49f979ea2f",
-    "chapitre_id": "production-marketing",
-    "titre": "‘We’re having way too much fun’: the couple behind hit LaplandUK on why they won’t sell it",
+    "id": "art-a0625ec4e4",
+    "chapitre_id": "relations-internationales",
+    "titre": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/19/laplanduk-manchester-founders-interview",
-    "date": "2026-12-19"
-  },
-  {
-    "id": "art-eec795efd1",
-    "chapitre_id": "production-marketing",
-    "titre": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+    "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
     "date": "2026-12-19"
   },
   {
@@ -640,14 +656,6 @@
     "date": "2026-12-13"
   },
   {
-    "id": "art-3e87b3c002",
-    "chapitre_id": "management-rh",
-    "titre": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
-    "date": "2026-12-11"
-  },
-  {
     "id": "art-6f0895b174",
     "chapitre_id": "compta-audit",
     "titre": "Investigation opened into auditors of Manchester City’s accounts",
@@ -678,14 +686,6 @@
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/food/2026/dec/10/the-mackerel-mystery-tinned-fish-is-hugely-popular-but-what-are-you-actually-eating",
     "date": "2026-12-10"
-  },
-  {
-    "id": "art-c019b26540",
-    "chapitre_id": "management-rh",
-    "titre": "Spotify cuts hundreds of jobs as it reshapes operations amid AI push",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy",
-    "date": "2026-12-09"
   },
   {
     "id": "art-3b76123bbb",
