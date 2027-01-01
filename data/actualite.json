@@ -1,5 +1,85 @@
 [
   {
+    "id": "art-04bb3262a0",
+    "chapitre_id": "finance",
+    "titre": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-cd157f6b09",
+    "chapitre_id": "finance",
+    "titre": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-b409257d9b",
+    "chapitre_id": "finance",
+    "titre": "Energy bills shock and savings tax changes: the key dates for British households in early 2027",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2027/jan/01/energy-bills-shock-savings-tax-changes-uk-households-2027",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-330681b50f",
+    "chapitre_id": "finance",
+    "titre": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-4e7b513167",
+    "chapitre_id": "finance",
+    "titre": "10 wonderful walks around the world",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/906eddb5-fccb-4c3d-a3a9-3d966c316a1d",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-a4a0c9f611",
+    "chapitre_id": "finance",
+    "titre": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-f98e7f950a",
+    "chapitre_id": "relations-internationales",
+    "titre": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-42a64ccb2d",
+    "chapitre_id": "relations-internationales",
+    "titre": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2027/jan/01/how-readers-cope-with-ever-higher-energy-bills",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-efd86905d8",
+    "chapitre_id": "relations-internationales",
+    "titre": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-b316fa42d1",
+    "chapitre_id": "relations-internationales",
+    "titre": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+    "date": "2027-01-01"
+  },
+  {
     "id": "art-577ec789ee",
     "chapitre_id": "finance",
     "titre": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
@@ -64,6 +144,22 @@
     "date": "2026-12-31"
   },
   {
+    "id": "art-8020f86b46",
+    "chapitre_id": "relations-internationales",
+    "titre": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "art-deb1e2e2b6",
+    "chapitre_id": "relations-internationales",
+    "titre": "Energy bills jump: how to switch providers and is it worth it?",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2026/nov/18/energy-price-cap-rise-how-to-beat-the-january-hike",
+    "date": "2026-12-31"
+  },
+  {
     "id": "art-4443a10251",
     "chapitre_id": "management-rh",
     "titre": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
@@ -120,67 +216,11 @@
     "date": "2026-12-30"
   },
   {
-    "id": "art-4121ad386d",
-    "chapitre_id": "finance",
-    "titre": "Biggest hedge funds thrive in banner fundraising year for sector",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-e0bd02f144",
-    "chapitre_id": "finance",
-    "titre": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-5a7d83ea3b",
-    "chapitre_id": "finance",
-    "titre": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-c421cd7b17",
-    "chapitre_id": "finance",
-    "titre": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-    "date": "2026-12-30"
-  },
-  {
     "id": "art-d17a077e69",
     "chapitre_id": "production-marketing",
     "titre": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-b1f697dfa8",
-    "chapitre_id": "si-technologies",
-    "titre": "Forget the corporate ladder: gen Zers are building careers through content creation",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-782e88b45a",
-    "chapitre_id": "si-technologies",
-    "titre": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-8045f52b18",
-    "chapitre_id": "si-technologies",
-    "titre": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
     "date": "2026-12-30"
   },
   {
@@ -208,20 +248,28 @@
     "date": "2026-12-30"
   },
   {
-    "id": "art-af428ae3a0",
-    "chapitre_id": "finance",
-    "titre": "Discount retailer Poundstretcher on brink of administration",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-29"
+    "id": "art-b1f697dfa8",
+    "chapitre_id": "si-technologies",
+    "titre": "Forget the corporate ladder: gen Zers are building careers through content creation",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators",
+    "date": "2026-12-30"
   },
   {
-    "id": "art-49bcca1c54",
-    "chapitre_id": "finance",
-    "titre": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+    "id": "art-782e88b45a",
+    "chapitre_id": "si-technologies",
+    "titre": "Gigs, AI and the hellish job hunt in today’s San Francisco",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-    "date": "2026-12-29"
+    "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "art-8045f52b18",
+    "chapitre_id": "si-technologies",
+    "titre": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast",
+    "date": "2026-12-30"
   },
   {
     "id": "art-7c5df56296",
@@ -229,6 +277,14 @@
     "titre": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "art-125f12d2f2",
+    "chapitre_id": "relations-internationales",
+    "titre": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
     "date": "2026-12-29"
   },
   {
@@ -264,14 +320,6 @@
     "date": "2026-12-29"
   },
   {
-    "id": "art-125f12d2f2",
-    "chapitre_id": "relations-internationales",
-    "titre": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-    "date": "2026-12-29"
-  },
-  {
     "id": "art-07541e76f9",
     "chapitre_id": "rse-gouvernance",
     "titre": "Why politicians chasing economic growth is a lie | Radical Thinking – podcast",
@@ -293,14 +341,6 @@
     "titre": "Anna Tims’ dishonours list: awards for the year’s worst customer service",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/money/2026/dec/28/anna-tims-dishonours-list-awards-worst-customer-service",
-    "date": "2026-12-28"
-  },
-  {
-    "id": "art-22805becd7",
-    "chapitre_id": "si-technologies",
-    "titre": "Singapore charges Megaspeed over Nvidia chip transfers",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
     "date": "2026-12-28"
   },
   {
@@ -336,19 +376,27 @@
     "date": "2026-12-28"
   },
   {
-    "id": "art-2fd31ff810",
-    "chapitre_id": "rse-gouvernance",
-    "titre": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
-    "date": "2026-12-28"
-  },
-  {
     "id": "art-cf4585a7d3",
     "chapitre_id": "management-rh",
     "titre": "Trump’s Cuban fireworks are a gamble",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "art-22805becd7",
+    "chapitre_id": "si-technologies",
+    "titre": "Singapore charges Megaspeed over Nvidia chip transfers",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "art-2fd31ff810",
+    "chapitre_id": "rse-gouvernance",
+    "titre": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
     "date": "2026-12-28"
   },
   {
@@ -365,14 +413,6 @@
     "titre": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "art-e843ac425c",
-    "chapitre_id": "relations-internationales",
-    "titre": "Trump will not sign China export controls bill but says it will become law",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
     "date": "2026-12-27"
   },
   {
@@ -397,6 +437,14 @@
     "titre": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "art-fa43945cfa",
+    "chapitre_id": "management-rh",
+    "titre": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
     "date": "2026-12-26"
   },
   {
@@ -432,12 +480,12 @@
     "date": "2026-12-26"
   },
   {
-    "id": "art-fa43945cfa",
+    "id": "art-d42a1d292f",
     "chapitre_id": "management-rh",
-    "titre": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+    "titre": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
     "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
-    "date": "2026-12-26"
+    "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+    "date": "2026-12-25"
   },
   {
     "id": "art-c0ba6f158a",
@@ -445,30 +493,6 @@
     "titre": "Amazon opens door to AI shopping assistants despite ad revenue threat",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "art-a6231a9797",
-    "chapitre_id": "relations-internationales",
-    "titre": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "art-90aff02431",
-    "chapitre_id": "relations-internationales",
-    "titre": "China warns of global economic chaos over US chip law",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "art-d42a1d292f",
-    "chapitre_id": "management-rh",
-    "titre": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
     "date": "2026-12-25"
   },
   {
@@ -496,14 +520,6 @@
     "date": "2026-12-24"
   },
   {
-    "id": "art-e5395af65b",
-    "chapitre_id": "relations-internationales",
-    "titre": "Trump set to impose export controls on AI chips to China",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-    "date": "2026-12-24"
-  },
-  {
     "id": "art-4d8aba9154",
     "chapitre_id": "rse-gouvernance",
     "titre": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
@@ -520,27 +536,19 @@
     "date": "2026-12-23"
   },
   {
-    "id": "art-86f6fc738b",
-    "chapitre_id": "si-technologies",
-    "titre": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-    "date": "2026-12-23"
-  },
-  {
-    "id": "art-5e3d774228",
-    "chapitre_id": "relations-internationales",
-    "titre": "US and China agree to extend trade truce for another six months",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-    "date": "2026-12-23"
-  },
-  {
     "id": "art-7ae56111b5",
     "chapitre_id": "management-rh",
     "titre": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "art-86f6fc738b",
+    "chapitre_id": "si-technologies",
+    "titre": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
     "date": "2026-12-23"
   },
   {
@@ -557,22 +565,6 @@
     "titre": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "art-2755cdf956",
-    "chapitre_id": "si-technologies",
-    "titre": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "art-1ee2b4c97a",
-    "chapitre_id": "relations-internationales",
-    "titre": "China and EU criticise US move to restrict AI chip exports",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
     "date": "2026-12-22"
   },
   {
@@ -597,6 +589,14 @@
     "titre": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "art-2755cdf956",
+    "chapitre_id": "si-technologies",
+    "titre": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
     "date": "2026-12-22"
   },
   {
