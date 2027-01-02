@@ -1,5 +1,77 @@
 [
   {
+    "id": "art-4bbeb86f0a",
+    "chapitre_id": "finance",
+    "titre": "Middle East conflict could tip world closer to recession, economist warns",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "art-941fd9932b",
+    "chapitre_id": "finance",
+    "titre": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "art-97d90bb18c",
+    "chapitre_id": "finance",
+    "titre": "‘A once-in-a-lifetime chance’: can Britain’s flying taxi pioneer live up to the hype?",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2027/jan/02/can-britain-flying-taxi-pioneer-live-up-to-hype",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "art-466406a506",
+    "chapitre_id": "finance",
+    "titre": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "art-2c09629aed",
+    "chapitre_id": "finance",
+    "titre": "‘There’s no going back’: how Paris transformed itself into a walking wonderland",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "art-688c188942",
+    "chapitre_id": "finance",
+    "titre": "Get financially resilient: eight ways to protect your money in 2027",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/money/2027/jan/02/protect-your-money-cyber-attacks-higher-energy-bills-interest-rate-rises",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "art-f5f5c0116e",
+    "chapitre_id": "relations-internationales",
+    "titre": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "art-c3e6632d9e",
+    "chapitre_id": "relations-internationales",
+    "titre": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "art-43386e39f9",
+    "chapitre_id": "production-marketing",
+    "titre": "Western brands confront new reality in China",
+    "source": "Financial Times",
+    "url": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+    "date": "2027-01-02"
+  },
+  {
     "id": "art-04bb3262a0",
     "chapitre_id": "finance",
     "titre": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
@@ -80,6 +152,46 @@
     "date": "2027-01-01"
   },
   {
+    "id": "art-f9dee9997b",
+    "chapitre_id": "relations-internationales",
+    "titre": "Baby boomers had it all, but they didn’t keep it all | Letters",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/society/2027/jan/01/baby-boomers-had-it-all-but-they-didnt-keep-it-all",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-fbce25e4fa",
+    "chapitre_id": "relations-internationales",
+    "titre": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-99ab88ece2",
+    "chapitre_id": "production-marketing",
+    "titre": "Gucci has ‘unlimited aura’ online – so why aren’t people buying?",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/fashion/2027/jan/01/gucci-has-unlimited-aura-online-why-arent-people-buying",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-6d5e4f80ef",
+    "chapitre_id": "production-marketing",
+    "titre": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "art-d78118109f",
+    "chapitre_id": "production-marketing",
+    "titre": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+    "date": "2027-01-01"
+  },
+  {
     "id": "art-577ec789ee",
     "chapitre_id": "finance",
     "titre": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
@@ -101,30 +213,6 @@
     "titre": "Activist short sellers enjoy revival as AI trade unravels",
     "source": "Financial Times",
     "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "art-4d28e24258",
-    "chapitre_id": "finance",
-    "titre": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "art-b8248b618d",
-    "chapitre_id": "production-marketing",
-    "titre": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "art-87b7955f92",
-    "chapitre_id": "production-marketing",
-    "titre": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
     "date": "2026-12-31"
   },
   {
@@ -160,6 +248,22 @@
     "date": "2026-12-31"
   },
   {
+    "id": "art-b8248b618d",
+    "chapitre_id": "production-marketing",
+    "titre": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "source": "BBC Business",
+    "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "art-87b7955f92",
+    "chapitre_id": "production-marketing",
+    "titre": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+    "date": "2026-12-31"
+  },
+  {
     "id": "art-4443a10251",
     "chapitre_id": "management-rh",
     "titre": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
@@ -176,54 +280,6 @@
     "date": "2026-12-31"
   },
   {
-    "id": "art-d05e1ab8c1",
-    "chapitre_id": "finance",
-    "titre": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-619555368d",
-    "chapitre_id": "finance",
-    "titre": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-58f4be2646",
-    "chapitre_id": "finance",
-    "titre": "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/30/uk-house-price-growth-flatlined-iran-war-borrowing-costs",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-780939bc43",
-    "chapitre_id": "finance",
-    "titre": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-9c6a4c7d94",
-    "chapitre_id": "finance",
-    "titre": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "art-d17a077e69",
-    "chapitre_id": "production-marketing",
-    "titre": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
-    "date": "2026-12-30"
-  },
-  {
     "id": "art-5b0e1ede99",
     "chapitre_id": "relations-internationales",
     "titre": "Young people have 'important part' in politics",
@@ -237,6 +293,14 @@
     "titre": "Millions of Britons risk too-high energy bills if they fail to read meters this week",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/money/2026/dec/30/millions-risk-too-high-energy-bills-price-cap-rise",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "art-d17a077e69",
+    "chapitre_id": "production-marketing",
+    "titre": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
     "date": "2026-12-30"
   },
   {
@@ -272,19 +336,19 @@
     "date": "2026-12-30"
   },
   {
-    "id": "art-7c5df56296",
-    "chapitre_id": "production-marketing",
-    "titre": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
-    "date": "2026-12-29"
-  },
-  {
     "id": "art-125f12d2f2",
     "chapitre_id": "relations-internationales",
     "titre": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "art-7c5df56296",
+    "chapitre_id": "production-marketing",
+    "titre": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
+    "source": "The Guardian — Business",
+    "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
     "date": "2026-12-29"
   },
   {
@@ -341,38 +405,6 @@
     "titre": "Anna Tims’ dishonours list: awards for the year’s worst customer service",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/money/2026/dec/28/anna-tims-dishonours-list-awards-worst-customer-service",
-    "date": "2026-12-28"
-  },
-  {
-    "id": "art-5fb0a309ed",
-    "chapitre_id": "relations-internationales",
-    "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "source": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-28"
-  },
-  {
-    "id": "art-63cbbad5d6",
-    "chapitre_id": "relations-internationales",
-    "titre": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
-    "date": "2026-12-28"
-  },
-  {
-    "id": "art-d0eee6c40c",
-    "chapitre_id": "relations-internationales",
-    "titre": "China puts brakes on infrastructure spending splurge",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
-    "date": "2026-12-28"
-  },
-  {
-    "id": "art-90969c44dc",
-    "chapitre_id": "relations-internationales",
-    "titre": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
     "date": "2026-12-28"
   },
   {
@@ -504,36 +536,12 @@
     "date": "2026-12-24"
   },
   {
-    "id": "art-9a46dd1e2f",
-    "chapitre_id": "production-marketing",
-    "titre": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
-    "source": "Financial Times",
-    "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
-    "date": "2026-12-24"
-  },
-  {
-    "id": "art-dff6480d05",
-    "chapitre_id": "production-marketing",
-    "titre": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-    "date": "2026-12-24"
-  },
-  {
     "id": "art-4d8aba9154",
     "chapitre_id": "rse-gouvernance",
     "titre": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
     "source": "The Guardian — Business",
     "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
     "date": "2026-12-24"
-  },
-  {
-    "id": "art-e0dd490a9c",
-    "chapitre_id": "production-marketing",
-    "titre": "This Christmas, Americans are spending like Santa but feeling like Scrooge",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality",
-    "date": "2026-12-23"
   },
   {
     "id": "art-7ae56111b5",
@@ -558,14 +566,6 @@
     "source": "Financial Times",
     "url": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
     "date": "2026-12-23"
-  },
-  {
-    "id": "art-ae934ddb90",
-    "chapitre_id": "production-marketing",
-    "titre": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
-    "source": "The Guardian — Business",
-    "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
-    "date": "2026-12-22"
   },
   {
     "id": "art-dfec35369b",
